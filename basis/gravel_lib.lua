@@ -91,6 +91,13 @@ function techage.register_ore_for_gravelsieve(ore_name, probability)
 	ore_probability[ore_name] = probability
 end
 
+-- Returns the ore probability table (ore name -> 1/probability).
+-- The table is filled on `minetest.register_on_mods_loaded`.
+-- Use register_ore_for_gravelsieve() to add or change entries.
+function techage.get_gravelsieve_ores()
+	return ore_probability
+end
+
 -- determine ore based on the calculated probability
 function techage.gravelsieve_get_random_gravel_ore()
 	for ore, probability in pairs(ore_probability) do

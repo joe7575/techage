@@ -96,6 +96,17 @@ Change the probability of ores or register new ores for sieving.
 techage.register_ore_for_gravelsieve(ore_name, probability)
 ```
 
+Read the currently registered ores and their probabilities:
+
+```lua
+techage.get_gravelsieve_ores()
+```
+
+Returns a table mapping ore names to their probability (`1/probability`).
+The table is filled on `minetest.register_on_mods_loaded`, so call this
+after mods have been loaded and treat the result as read-only. Use
+`register_ore_for_gravelsieve()` to add or change entries.
+
 Example:
 
 ```lua
