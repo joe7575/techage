@@ -1,40 +1,84 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-# install mistune v0.8.4 with: pip install mistune==0.8.4
-# or with: pip install mistune==0.8.4 --break-system-packages
+# Requires mistune >= 3.0 (tested with 3.1.4)
+# On Debian/Ubuntu: apt install python3-mistune
 
 import re
 import mistune
 
-assert(mistune.__version__ == "0.8.4")
+if not hasattr(mistune, "create_markdown"):
+    raise RuntimeError(
+        "This script requires mistune >= 3.0 (installed: %s)" % mistune.__version__
+    )
 
-__version__ = "1.0"
+__version__ = "1.1"
 
-class WikiLinkInlineLexer(mistune.InlineLexer):
-    def enable_wiki_link(self):
-        # add wiki_link rules
-        self.rules.wiki_link = re.compile(
-            r'\['                     # [
-            r'([\s\S]+?\|[\s\S]+?)'   # name| img-type
-            r'\](?!\])'               # ]
-        )
 
-        # Add wiki_link parser to default rules
-        # you can insert it some place you like
-        # but place matters, maybe 3 is not good
-        self.default_rules.insert(3, 'wiki_link')
+def wiki_link_plugin(md):
+    def parse_wiki_link(inline, m, state):
+        state.append_token({"type": "wiki_link", "raw": m.group(0)})
+        return m.end()
 
-    def output_wiki_link(self, m):
-        text = m.group(1)
-        name, itype = text.split('|')
-        # you can create an custom render
-        # you can also return the html if you like
-        return self.renderer.wiki_link(name, itype)
+    md.inline.register(
+        "wiki_link",
+        r"\[([\s\S]+?\|[\s\S]+?)\](?!\])",
+        parse_wiki_link,
+        before="link",
+    )
 
-class MarkdownToLua(mistune.Renderer):
-    def __init__(self, *args, **kwargs):
-        mistune.Renderer.__init__(self, *args, **kwargs)
+
+def preprocess_markdown(src):
+    """
+    Adapt mistune 3 whitespace handling to the mistune 0.8 output this script
+    was originally written for.
+    """
+    lines = src.split("\n")
+    out = []
+    in_code = False
+    in_list = False
+    list_content_indent = 0
+    for i, line in enumerate(lines):
+        if line.lstrip().startswith("```"):
+            in_code = not in_code
+            out.append(line)
+            continue
+        if not in_code:
+            if line.strip() == "":
+                in_list = False
+                out.append(line)
+                continue
+            marker = re.match(r"^(\s*)([-*+]|\d+[.)])\s+", line)
+            if marker:
+                in_list = True
+                list_content_indent = (
+                    len(marker.group(1)) + len(marker.group(2)) + 1
+                )
+            elif in_list:
+                n = len(line) - len(line.lstrip(" "))
+                if n > list_content_indent:
+                    line = line[:n] + "\x00" * (n - list_content_indent) + line[n:]
+            nxt = lines[i + 1] if i + 1 < len(lines) else ""
+            block_end = (
+                nxt.strip() == ""
+                or nxt.lstrip().startswith(("#", "```"))
+                or re.match(r"^\s*([-*+]|\d+[.)])\s", nxt)
+            )
+            if line.lstrip().startswith("#"):
+                line = line.rstrip()
+            elif block_end:
+                line = re.sub(r" +$", lambda m: "\x00" * len(m.group(0)), line)
+            elif line.endswith(" ") and not line.endswith("  "):
+                line = line[:-1] + "\x00"
+            line = re.sub(r"^(\s*\d+)\)", r"\1\\)", line)
+            if "\t" in line and not line.startswith("\t"):
+                line = line.replace("\t", " ")
+        out.append(line)
+    return "\n".join(out)
+
+
+class MarkdownToLua:
+    def __init__(self):
         self.item_name = ""
         self.plan_table = ""
         self.is_first_header = True
@@ -46,6 +90,7 @@ class MarkdownToLua(mistune.Renderer):
         print("Markdown-to-Lua v%s" % __version__)
 
     def m2l_formspec_escape(self, text):
+        text = text.replace("\x00", " ")
         text = text.replace("\\", "")
         text = text.replace("[", "\\\\[")
         text = text.replace("]", "\\\\]")
@@ -66,100 +111,116 @@ class MarkdownToLua(mistune.Renderer):
         self.lPlanTable.append(self.plan_table)
         self.plan_table = ""
     ##
+    ## Inline Level
+    ##
+    def render_inline(self, tokens):
+        out = []
+        for tok in tokens:
+            out.append(self.render_inline_token(tok))
+        return "".join(out)
+
+    def render_inline_token(self, tok):
+        t = tok["type"]
+        if t == "text":
+            return self.m2l_formspec_escape(tok.get("raw", ""))
+        if t in ("softbreak", "linebreak"):
+            return "\\n"
+        if t in ("strong", "emphasis"):
+            return "*%s*" % self.m2l_formspec_escape(
+                self.render_inline(tok.get("children", []))
+            )
+        if t == "codespan":
+            return "'%s'" % self.m2l_formspec_escape(tok.get("raw", "").strip())
+        if t == "link":
+            """
+            Used for plans and images:
+            [myimage](/image/)
+            [myplan](/plan/)
+            """
+            attrs = tok.get("attrs") or {}
+            link = attrs.get("url", "")
+            content = self.render_inline(tok.get("children", []))
+            if link == "/image/":
+                self.item_name = content
+            elif link == "/plan/":
+                self.plan_table = content
+            return content
+        if t == "image":
+            return ""
+        if t == "wiki_link":
+            """
+            Used for plans and images:
+            [myimage|image]
+            [myplan|plan]
+            """
+            text = re.match(r"\[([\s\S]+?\|[\s\S]+?)\](?!\])", tok.get("raw", "")).group(1)
+            name, itype = text.split("|")
+            if itype == "image":
+                self.item_name = name
+            elif itype == "plan":
+                self.plan_table = name
+            return ""
+        if t == "inline_html":
+            return ""
+        return tok.get("raw", "")
+
+    ##
     ## Block Level
     ##
-    def block_code(self, code, lang):
-        text = self.m2l_formspec_escape(code.strip())
-        lines = text.split("\\n")
-        lines = ["    " + item for item in lines]
-        self.text_chunck.extend(lines)
-        self.text_chunck.append("")
-        return ""
+    def render_blocks(self, tokens):
+        for tok in tokens:
+            t = tok["type"]
+            if t == "heading":
+                if not self.is_first_header:
+                    self.m2l_add_last_paragraph()
+                self.is_first_header = False
+                text = self.render_inline(tok.get("children", []))
+                level = tok["attrs"]["level"]
+                self.lTitle.append("%u,%s" % (level, self.m2l_formspec_escape(text)))
+            elif t == "paragraph":
+                text = self.render_inline(tok.get("children", []))
+                lines = text.split("\\n") + [""]
+                self.text_chunck.extend(lines)
+            elif t == "list":
+                body = "".join(self.render_list_item(it) for it in tok.get("children", []))
+                lines = body.split("\n")
+                self.text_chunck.extend(lines)
+            elif t == "block_code":
+                text = self.m2l_formspec_escape(tok.get("raw", "").strip())
+                lines = text.split("\\n")
+                lines = ["    " + item for item in lines]
+                self.text_chunck.extend(lines)
+                self.text_chunck.append("")
+            elif t == "thematic_break":
+                self.text_chunck.append("\n----------------------------------------------------\n")
+            elif t == "blank_line":
+                pass
+            elif t == "block_quote":
+                self.render_blocks(tok.get("children", []))
 
-    def header(self, text, level, raw=None):
-        if not self.is_first_header:
-            self.m2l_add_last_paragraph()
-        self.is_first_header = False
-        self.lTitle.append("%u,%s" % (level, self.m2l_formspec_escape(text)))
-        return ""
-        
-    def hrule(self):
-        self.text_chunck.append("\n----------------------------------------------------\n")
-        return ""
+    def render_block_inline(self, tokens):
+        out = []
+        for tok in tokens:
+            t = tok["type"]
+            if t in ("block_text", "paragraph"):
+                out.append(self.render_inline(tok.get("children", [])))
+            elif t == "list":
+                out.append("".join(self.render_list_item(it) for it in tok.get("children", [])))
+            else:
+                out.append(self.render_inline_token(tok))
+        return "".join(out)
 
-    def paragraph(self, text):
-        lines = text.split("\\n") + [""]
-        self.text_chunck.extend(lines)
-        return ""
-        
-    def list(self, body, ordered=True):
-        lines = body.split("\n")
-        self.text_chunck.extend(lines)
-        return ""
-        
-    def list_item(self, text):
+    def render_list_item(self, tok):
+        text = self.render_block_inline(tok.get("children", []))
         return "  - %s\n" % text.strip()
-    ##
-    ## Span Level
-    ##
-    def emphasis(self, text):
-        return "*%s*" % self.m2l_formspec_escape(text)
-
-    def double_emphasis(self, text):
-        return "*%s*" % self.m2l_formspec_escape(text)
-
-    def codespan(self, text):
-        return "'%s'" % self.m2l_formspec_escape(text)
-
-    def text(self, text):
-        return self.m2l_formspec_escape(text)
-
-    def link(self, link, title, content):
-        """
-        Used for plans and images:
-        [myimage](/image/)
-        [myplan](/plan/)
-        """
-        if link == "/image/":
-            self.item_name = content
-        elif link == "/plan/":
-            self.plan_table = content
-        return content
-
-    def wiki_link(self, name, itype):
-        """
-        Used for plans and images:
-        [myimage|image]
-        [myplan|plan]
-        """
-        if itype == "image":
-            self.item_name = name
-        elif itype == "plan":
-            self.plan_table = name
-        return ""
-
-    def autolink(self, link, is_email=False):
-        return link
-        
-    def linebreak(self):
-        return "\\n"
-        
-    def newline(self):
-        return "\\n"
-
-    def inline_html(self, text):
-        #print(text)
-        pass
 
     def parse_md_file(self, src_name):
         print(" - Read MD file '%s'" % src_name)
-        inline = WikiLinkInlineLexer(self)
-        # enable the feature
-        inline.enable_wiki_link()
-        md = mistune.Markdown(renderer=self, inline=inline)
-        md.renderer.src_name = src_name
-        md.render(open(src_name, 'r').read())
-        md.renderer.m2l_add_last_paragraph()
+        md = mistune.create_markdown(renderer=None, plugins=[wiki_link_plugin])
+        with open(src_name, "r", encoding="utf-8") as f:
+            tokens = md(preprocess_markdown(f.read()))
+        self.render_blocks(tokens)
+        self.m2l_add_last_paragraph()
 
     def lua_table(self, key, lData):
         lOut = []
@@ -186,9 +247,9 @@ class MarkdownToLua(mistune.Renderer):
     def gen_lua_file(self, dest_name):
         print(" - Write Lua file '%s'" % dest_name)
         lOut = []
-        s = ",\n".join([self.lua_table("titles", self.lTitle), 
-                self.lua_text_table("texts", self.lText), 
-                self.lua_table("images", self.lItemName), 
+        s = ",\n".join([self.lua_table("titles", self.lTitle),
+                self.lua_text_table("texts", self.lText),
+                self.lua_table("images", self.lItemName),
                 self.lua_table("plans", self.lPlanTable)])
         open(dest_name, "w").write("return {\n%s\n}" % s)
         print("done.")

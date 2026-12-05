@@ -105,7 +105,7 @@ return {
     "\n"..
     "Mögliche Fehlermeldungen des Controllers:\n"..
     "\n"..
-    "  - \"Magnet detection error\": Nicht alle 56 Magnete per Stromkabel erreichbar\n"..
+    "  - \"Magnet detection error\": Nicht alle 56 Magnete per Stromkabel erreichbar — prüfe die Kabelverbindungen zu allen Magneten und ob der Reaktorbereich per Forceload geladen ist. (Eine fehlende Stromversorgung wird separat als \"No power\" gemeldet.)\n"..
     "  - \"Plasma ring shape error\": Innenraum des Plasmarings nicht frei (Luft)\n"..
     "  - \"Shell shape error\": Hülle um die Magnete unvollständig (zeigt\\, bei wie vielen Magneten die Hülle komplett ist)\n"..
     "  - \"Nucleus detection error\": Kern fehlt oder nicht korrekt platziert\n"..

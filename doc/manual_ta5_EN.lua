@@ -104,7 +104,7 @@ return {
     "\n"..
     "Possible error messages from the Controller:\n"..
     "\n"..
-    "  - \"Magnet detection error\": Not all 56 magnets reachable via power cable\n"..
+    "  - \"Magnet detection error\": Not all 56 magnets reachable via power cable — check the cable connections to all magnets and that the reactor area is force-loaded. (A missing power supply is reported separately as \"No power\".)\n"..
     "  - \"Plasma ring shape error\": Interior of the plasma ring not clear (air)\n"..
     "  - \"Shell shape error\": Shell around the magnets incomplete (shows how many magnets have complete shell)\n"..
     "  - \"Nucleus detection error\": Core missing or not correctly placed\n"..

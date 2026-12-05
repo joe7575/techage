@@ -85,7 +85,7 @@ The fusion reactor is switched on via the TA5 Fusion Reactor Controller. The fus
 
 Possible error messages from the Controller:
 
-- "Magnet detection error": Not all 56 magnets reachable via power cable
+- "Magnet detection error": Not all 56 magnets reachable via power cable — check the cable connections to all magnets and that the reactor area is force-loaded. (A missing power supply is reported separately as "No power".)
 - "Plasma ring shape error": Interior of the plasma ring not clear (air)
 - "Shell shape error": Shell around the magnets incomplete (shows how many magnets have complete shell)
 - "Nucleus detection error": Core missing or not correctly placed

@@ -85,7 +85,7 @@ Der Wärmetauscher besteht aus 3 Teilen (von unten nach oben: 1, 2, 3). Die Teil
 
 Mögliche Fehlermeldungen des Controllers:
 
-- "Magnet detection error": Nicht alle 56 Magnete per Stromkabel erreichbar
+- "Magnet detection error": Nicht alle 56 Magnete per Stromkabel erreichbar — prüfe die Kabelverbindungen zu allen Magneten und ob der Reaktorbereich per Forceload geladen ist. (Eine fehlende Stromversorgung wird separat als "No power" gemeldet.)
 - "Plasma ring shape error": Innenraum des Plasmarings nicht frei (Luft)
 - "Shell shape error": Hülle um die Magnete unvollständig (zeigt, bei wie vielen Magneten die Hülle komplett ist)
 - "Nucleus detection error": Kern fehlt oder nicht korrekt platziert
