@@ -17,6 +17,7 @@ TA4 Protected Chest=TA4 Coffre protégé
 
 ##[ basic_machines/chest.lua ]##
 ##[ basis/submenu.lua ]##
+##[ logic/book.lua ]##
 ##[ logic/button.lua ]##
 ##[ logic/command_converter.lua ]##
 ##[ logic/detector.lua ]##
@@ -90,17 +91,21 @@ Pusher=Poussoir
 Optionally configure@nthe pusher with one item=Configurer si nécessaire@nle pousseur avec un objet
 
 ##[ basic_machines/quarry.lua ]##
-Start level @= 0@nmeans the same level@nas the quarry is placed=
+Start level @= 0@nmeans the same level@nas the quarry is placed=Niveau de départ @= 0@nsignifie le même niveau@nque celui de la carrière
 Quarry=Carrière
 Start level=Niveau de départ
 Digging depth=Profondeur de creusement
 Hole size=Taille du trou
 inventory full=inventaire plein
+Max. number of active quarries reached!=Nombre maximal de carrières actives atteint !
 
 ##[ basic_machines/quarry.lua ]##
 ##[ basic_machines/waterremover.lua ]##
 area is protected=zone protégée
 finished=terminé
+
+##[ basic_machines/recipe_adapter.lua ]##
+TA4 Recipe Adapter=TA4 Adaptateur de recette
 
 ##[ basic_machines/recipeblock.lua ]##
 TA4 Recipe Block=TA4 Bloc de recette
@@ -111,11 +116,6 @@ Recipe=Recette
 
 ##[ basic_machines/recycler.lua ]##
 Recycler=Recycleur
-
-##[ basic_machines/source.lua ]##
-Power Source=Source d'énergie
-Axle Power Source=Source d'énergie à axe
-Ele Power Source=Source d'énergie électrique
 
 ##[ basic_machines/ta4_chest.lua ]##
 TA4 8x2000 Chest=TA4 Coffre 8x2000
@@ -156,7 +156,7 @@ tank full=Réservoir plein
 
 ##[ basis/boiler_lib.lua ]##
 Water Boiler=Chaudière à eau
-To add water punch@nthe boiler@nwith a water bucket=Pour ajouter de l'eau percuter@la chaudière@avec un seau d'eau
+To add water punch@nthe boiler@nwith a water bucket=Pour ajouter de l'eau percuter@nla chaudière@navec un seau d'eau
 
 ##[ basis/boiler_lib.lua ]##
 ##[ fusion_reactor/heatexchanger2.lua ]##
@@ -215,6 +215,9 @@ To add liquids punch@nthe tank@nwith a liquid container=Pour ajouter des liquide
 Liquid Tank=Réservoir de liquide
 Allow public access to the tank=Permettre l'accès public au réservoir
 
+##[ basis/pack_lib.lua ]##
+Use the cordless screwdriver to place it! (item must be in hotbar slot 1)=Utilisez le tournevis sans fil pour le placer ! (l'objet doit être dans la barre d'accès rapide, emplacement 1)
+
 ##[ basis/recipe_lib.lua ]##
 ##[ chemistry/ta4_reactor.lua ]##
 Catalyst=Catalyseur
@@ -233,6 +236,9 @@ Block @1 connected to @2 at pos. @3=Bloc @1 connecté à @2 à la position @3
 server not connected=Serveur non connecté
 Connected=Connecté
 Distance > @1 blocks=Distance > @1 blocs
+
+##[ basis/teleport.lua ]##
+##[ fusion_reactor/controller.lua ]##
 Ex-points missing (@1 < @2)=Points d'expérience manquants (@1 < @2)
 
 ##[ basis/tube_wall_entry.lua ]##
@@ -482,10 +488,10 @@ TA5 Fusion Reactor Nucleus=TA5 Noyau du réacteur à fusion
 ##[ fusion_reactor/ta5_pump.lua ]##
 Operation=Fonctionnement
 Pump direction=Sens de pompage
-TA5 Pump=TA5 Pompe
-blocked: destination full or not connected=bloqué : destination pleine ou non connectée
 Coolant=Liquide de refroidissement
 Amount of isobutane in the cooling system=Quantité d'isobutane dans le circuit de refroidissement
+TA5 Pump=TA5 Pompe
+blocked: destination full or not connected=bloqué : destination pleine ou non connectée
 
 ##[ fusion_reactor/ta5_pump.lua ]##
 ##[ liquids/pump.lua ]##
@@ -507,7 +513,6 @@ Electricity=Électricité
 
 ##[ hydrogen/electrolyzer.lua ]##
 ##[ hydrogen/nitrogen.lua ]##
-Storage full=Stockage plein
 Turnoff point reached=Point d'arrêt atteint
 Maximum power consumption [ku]=Consommation d'énergie maximale [ku]
 Maximum possible@ncurrent consumption=Consommation de courant@nmaximale possible
@@ -515,6 +520,11 @@ Current limitation=Limitation de courant
 Configurable value@nfor the current limit=Valeur configurable@npour la limite de courant
 Turnoff point=Point d'arrêt
 If the charge of the storage@nsystem falls below the configured value,@nthe block switches off=Si la charge du système de stockage@ntombe en dessous de la valeur configurée,@nle bloc s'éteint
+
+##[ hydrogen/electrolyzer.lua ]##
+##[ hydrogen/nitrogen.lua ]##
+##[ ta5_nodes/ta5_digitizer.lua ]##
+Storage full=Stockage plein
 
 ##[ hydrogen/fuelcell.lua ]##
 Fuel Cell=Cellules à combustible
@@ -559,10 +569,10 @@ Menu,Recipes=Menu, Recettes
 Menu=Menu
 Melting Guide=Guide de fusion
 Heat=Chaleur
-Melting Pot active (heat@==
-Melting Pot inactive (heat@==
+Melting Pot active (heat@==Creuset actif (chaleur@=
+Melting Pot inactive (heat@==Creuset inactif (chaleur@=
 TA1 Melting Pot=TA1 Creuset
-Melting Pot inactive (heat@=0)=
+Melting Pot inactive (heat@=0)=Creuset inactif (chaleur@=0)
 TA1 Melting=TA1 Fusion
 TA1 Burning=TA1 Brûlage
 
@@ -754,6 +764,8 @@ TA4 LED Street Lamp Arm=TA4 Bras de lampadaire à DEL
 
 ##[ liquids/ammonia.lua ]##
 TA4 Ammonia=TA4 Ammoniac
+Ammonia Cylinder Small=Cylindre d'ammoniac de petite taille
+Ammonia Cylinder Large=Cylindre d'ammoniac de grande taille
 
 ##[ liquids/filler.lua ]##
 Liquid Filler=Remplisseur de liquide
@@ -816,6 +828,13 @@ TA3 Terminal=Terminal TA3
 ##[ move_controller/flycontroller.lua ]##
 ##[ move_controller/movecontroller.lua ]##
 Operational mode=Mode de fonctionnement
+
+##[ logic/book.lua ]##
+TA4 Book=Livre TA4
+Numbers=Numéros
+Notes=Notes
+Title:=Titre :
+Close=Fermer
 
 ##[ logic/button.lua ]##
 Button or switch=Bouton ou interrupteur
@@ -954,12 +973,12 @@ TA3 Light Detector=TA3 Détecteur de lumière
 
 ##[ logic/logic_block.lua ]##
 Send an 'on'/'off' command if the@nexpression becomes true.@n=Envoyer une commande 'on'/'off' si@nl'expression devient vraie.@n
-@nRule:@n<output> @= on/off if <input-expression> is true@n=
+@nRule:@n<output> @= on/off if <input-expression> is true@n=@nRègle :@n<output> @= on/off si <input-expression> est vraie@n
 @n<output> is the block number to which the@ncommand should be sent.@n=@n<output> est le numéro de bloc vers lequel la@ncommande doit être envoyée.@n
 @n<input-expression> is a boolean expression@nwhere input numbers are evaluated.@n=@n<input-expression> est une expression booléenne@noù les nombres d'entrée sont évalués.@n
-@nExamples:@n1234 @=@= on@n1234 @=@= off@n1234 @=@= on and 2345 @=@= off@n2345 ~@= 3456@n=
-@nValid operators:@nand   or   on   off   me   @=@=   ~@=   (   )@n=
-'~@=' means: not equal@n=
+@nExamples:@n1234 @=@= on@n1234 @=@= off@n1234 @=@= on and 2345 @=@= off@n2345 ~@= 3456@n=@nExemples :@n1234 @=@= on@n1234 @=@= off@n1234 @=@= on and 2345 @=@= off@n2345 ~@= 3456@n
+@nValid operators:@nand   or   on   off   me   @=@=   ~@=   (   )@n=@nOpérateurs valides :@nand   or   on   off   me   @=@=   ~@=   (   )@n
+'~@=' means: not equal@n='~@=' signifie : différent de@n
 'me' has to be used for the own block number.@n='me' doit être utilisé pour votre propre numéro de bloc.@n
 @nAll rules are checked with each received@ncommand.=@nToutes les règles sont vérifiées à chaque@ncommande reçue.
 @nThe internal processing time for all@ncommands is 100 ms.=@nLe temps de traitement interne pour toutes les@ncommandes est de 100 ms.
@@ -1025,7 +1044,7 @@ TA4 Player Detector=TA4 Détecteur de joueurs
 [TechAge Programmer] node programmed!=[TechAge Programmateur] Nœud programmé !
 [TechAge Programmer] Error: invalid numbers!=[TechAge Programmateur] Erreur : numéros invalides !
 [TechAge Programmer] Error: programmer not supported!=[TechAge Programmateur] Erreur : programmateur non pris en charge !
-TechAge Programmer (right @= read number, left @= write numbers)=
+TechAge Programmer (right @= read number, left @= write numbers)=Programmateur TechAge (droite @= lire le numéro, gauche @= écrire les numéros)
 
 ##[ logic/repeater.lua ]##
 TA3 Repeater=TA3 Répéteur
@@ -1418,6 +1437,23 @@ TA4 Laser Beam Receiver=TA4 Récepteur de faisceau laser
 ##[ ta4_power/transformer.lua ]##
 TA4 Isolation Transformer=TA4 Transformateur d'isolement
 
+##[ ta5_nodes/ta5_digitizer.lua ]##
+TA5 Digitizer=TA5 Digitizer
+Control,Storage=Commande,Stockage
+Configured@nItem=Configuré@nObjet
+Needs @1 ku power=Nécessite @1 ku d'énergie
+pull=pull
+push=push
+no configured item=aucun objet configuré
+No configured item=Aucun objet configuré
+Wrong item returned: expected @1, got @2=Mauvais objet renvoyé : @1 attendu, @2 reçu
+Invalid item type=Type d'objet invalide
+Item not storable (not stackable, has metadata, or is worn)=Objet non stockable (non empilable, a des métadonnées ou est usé)
+[Digitizer] Stop the Digitizer first!=[Digitizer] Arrêtez d'abord le Digitizer !
+[Digitizer] Storage not empty! Empty the storage first.=[Digitizer] Stockage non vide ! Veuillez d'abord le vider.
+TA5 Control Unit=TA5 Unité de commande
+TA5 SSD=TA5 SSD
+
 ##[ teleport/teleport_pipe.lua ]##
 TA5 Teleport Block Liquids=TA5 Bloc de téléportation de liquides
 
@@ -1428,8 +1464,8 @@ Remote block error=Bloc distant en erreur
 ##[ teleport/teleport_tube.lua ]##
 TA5 Teleport Block Items=TA5 Bloc de téléportation d'objets
 
-##[ tools/assembly_tool.lua ]##
-TechAge Assembly Tool=TechAge Outil d'assemblage
+##[ tools/cordless_screwdriver.lua ]##
+TechAge Cordless Screwdriver=Tournevis sans fil TechAge
 
 ##[ tools/end_wrench.lua ]##
 Biome=Biome
@@ -1438,7 +1474,7 @@ Node owner=Propriétaire du nœud
 Pump connected to tank(s) with: @1=Pompe reliée à des réservoirs contenant : @1
 Pump connected to no/empty tank(s).=Pompe reliée à des réservoirs vides ou inexistants.
 Position=Position
-TechAge Info Tool (use @= read status info)=
+TechAge Info Tool (use @= read status info)=Outil d'information TechAge (utiliser @= lire les infos d'état)
 
 ##[ tools/pipe_wrench.lua ]##
 TA3 Drill Pipe Wrench=TA3 Clé à tuyaux de forage
@@ -1466,6 +1502,10 @@ TA4 Wind Turbine Signal Lamp=TA4 Lampe de signalisation d'éolienne
 
 ##### not used anymore #####
 
+Power Source=Source d'énergie
+Axle Power Source=Source d'énergie à axe
+Ele Power Source=Source d'énergie électrique
+TechAge Assembly Tool=TechAge Outil d'assemblage
 TA3 Detector=Détecteur TA3
 TA4 Detector=Détecteur TA4
 TA3 Akku Box=TA3 Boite Akku
@@ -1487,22 +1527,3 @@ Use a trowel to remove the node.=Utilisez une truelle pour enlever le noeud.
 TA3 Valve closed=TA3 Valve fermée
 TA3 Valve open=TA3 Valve ouverte
 Here is not enough wind (A free air space of 41x41x21 m is necessary)!=Ici, il n'y a pas assez de vent (un espace libre de 41x41x21 m est nécessaire)!
-Item not storable (not stackable, has metadata, or is worn)=Objet non stockable (non empilable, a des métadonnées ou est usé)
-Wrong item returned: expected @1, got @2=Mauvais objet renvoyé : @1 attendu, @2 reçu
-[Digitizer] Storage not empty! Empty the storage first.=[Digitizer] Stockage non vide ! Veuillez d'abord le vider.
-
-##[ logic/book.lua ]##
-TA4 Book=Livre TA4
-Title:=Titre :
-Numbers=Numéros
-Notes=Notes
-Save=Sauvegarder
-Close=Fermer
-Cooling failed=Échec du refroidissement
-Meridium Ingot=Lingot de Méridium
-Plasma ring shape error=Erreur de forme de l'anneau de plasma
-Shell shape error@n(@1% found / 100% expected)=Erreur de forme de la coque@n(@1% trouvés / 100% attendus)
-Test Chest=Coffre de test
-Test Generator=Générateur de test
-Test Mini Tank=Mini-réservoir de test
-Test Storage=Stockage de test

@@ -17,6 +17,7 @@ TA4 Protected Chest=TA4 Gesicherte Kiste
 
 ##[ basic_machines/chest.lua ]##
 ##[ basis/submenu.lua ]##
+##[ logic/book.lua ]##
 ##[ logic/button.lua ]##
 ##[ logic/command_converter.lua ]##
 ##[ logic/detector.lua ]##
@@ -103,6 +104,9 @@ Max. number of active quarries reached!=Max. Anzahl aktiver Steinbrecher erreich
 area is protected=Bereich ist geschützt
 finished=fertig
 
+##[ basic_machines/recipe_adapter.lua ]##
+TA4 Recipe Adapter=
+
 ##[ basic_machines/recipeblock.lua ]##
 TA4 Recipe Block=TA4 Rezept Block
 
@@ -112,11 +116,6 @@ Recipe=Rezept
 
 ##[ basic_machines/recycler.lua ]##
 Recycler=Recycler
-
-##[ basic_machines/source.lua ]##
-Power Source=Stromquelle
-Axle Power Source=Achsenkraftquelle
-Ele Power Source=Ele Kraftquelle
 
 ##[ basic_machines/ta4_chest.lua ]##
 TA4 8x2000 Chest=TA4 8x2000 Kiste
@@ -216,6 +215,9 @@ To add liquids punch@nthe tank@nwith a liquid container=Um Flüssigkeit nachzuf�
 Liquid Tank=Flüssigkeitstank
 Allow public access to the tank=Erlaube öffentlichen Zugriff auf den Tank
 
+##[ basis/pack_lib.lua ]##
+Use the cordless screwdriver to place it! (item must be in hotbar slot 1)=Benutze den Akkuschrauber zum Setzen! (Item muss in Hotbar-Slot 1 liegen)
+
 ##[ basis/recipe_lib.lua ]##
 ##[ chemistry/ta4_reactor.lua ]##
 Catalyst=Katalysator
@@ -234,6 +236,9 @@ Block @1 connected to @2 at pos. @3=Block @1 verbunden mit @2 bei Position @3.
 server not connected=Server nicht verbunden
 Connected=Verbunden
 Distance > @1 blocks=Abstand > @1 Blöcke
+
+##[ basis/teleport.lua ]##
+##[ fusion_reactor/controller.lua ]##
 Ex-points missing (@1 < @2)=Erf.-Punkte fehlen  (@1 < @2)
 
 ##[ basis/tube_wall_entry.lua ]##
@@ -483,10 +488,10 @@ TA5 Fusion Reactor Nucleus=TA5 Fusionsreaktor Kern
 ##[ fusion_reactor/ta5_pump.lua ]##
 Operation=Betrieb
 Pump direction=Pumprichtung
-TA5 Pump=TA5 Pumpe
-blocked: destination full or not connected=blockiert: Ziel voll oder nicht verbunden
 Coolant=Kühlmittel
 Amount of isobutane in the cooling system=Menge des Isobutans im Kühlkreislauf
+TA5 Pump=TA5 Pumpe
+blocked: destination full or not connected=blockiert: Ziel voll oder nicht verbunden
 
 ##[ fusion_reactor/ta5_pump.lua ]##
 ##[ liquids/pump.lua ]##
@@ -508,7 +513,6 @@ Electricity=Strom
 
 ##[ hydrogen/electrolyzer.lua ]##
 ##[ hydrogen/nitrogen.lua ]##
-Storage full=Speicher voll
 Turnoff point reached=Abschaltpunkt erreicht
 Maximum power consumption [ku]=maximale Stromaufnahme
 Maximum possible@ncurrent consumption=Maximal mögliche Stromaufnahme
@@ -516,6 +520,11 @@ Current limitation=Strombegrenzung
 Configurable value@nfor the current limit=Konfigurierbarer Wert@nfür die Strombegrenzung
 Turnoff point=Abschaltpunkt
 If the charge of the storage@nsystem falls below the configured value,@nthe block switches off=unterschreitet die Ladung des@nSpeichersystems den konfigurierten@nWert, schaltet sich der Block ab
+
+##[ hydrogen/electrolyzer.lua ]##
+##[ hydrogen/nitrogen.lua ]##
+##[ ta5_nodes/ta5_digitizer.lua ]##
+Storage full=Speicher voll
 
 ##[ hydrogen/fuelcell.lua ]##
 Fuel Cell=Brennstoffzelle
@@ -755,6 +764,8 @@ TA4 LED Street Lamp Arm=TA4 LED Lampenarm
 
 ##[ liquids/ammonia.lua ]##
 TA4 Ammonia=Ammoniak
+Ammonia Cylinder Small=
+Ammonia Cylinder Large=
 
 ##[ liquids/filler.lua ]##
 Liquid Filler=Einfülltrichter
@@ -817,6 +828,13 @@ TA3 Terminal=TA3 Terminal
 ##[ move_controller/flycontroller.lua ]##
 ##[ move_controller/movecontroller.lua ]##
 Operational mode=Betriebsmodus
+
+##[ logic/book.lua ]##
+TA4 Book=TA4 Buch
+Numbers=Nummern
+Notes=Notizen
+Title:=Titel:
+Close=Schließen
 
 ##[ logic/button.lua ]##
 Button or switch=Taster oder Schalter
@@ -1419,6 +1437,23 @@ TA4 Laser Beam Receiver=TA4 Laserstrahl Empfänger
 ##[ ta4_power/transformer.lua ]##
 TA4 Isolation Transformer=TA4 Trenntransformator
 
+##[ ta5_nodes/ta5_digitizer.lua ]##
+TA5 Digitizer=TA5 Digitizer
+Control,Storage=Steuerung,Speicher
+Configured@nItem=Konfiguriertes@nItem
+Needs @1 ku power=
+pull=
+push=
+no configured item=kein Item konfiguriert
+No configured item=Kein Item konfiguriert
+Wrong item returned: expected @1, got @2=Falsches Item zurückgegeben: erwartet @1, erhalten @2
+Invalid item type=Ungültiger Item-Typ
+Item not storable (not stackable, has metadata, or is worn)=Item nicht speicherbar (nicht stapelbar, hat Metadaten oder ist beschädigt)
+[Digitizer] Stop the Digitizer first!=[Digitizer] Digitizer zuerst stoppen.[Digitizer] Speicher nicht leer! Bitte zuerst den Speicher leeren.
+[Digitizer] Storage not empty! Empty the storage first.=[Digitizer] Speicher nicht leer! Speicher zuerst leeren.
+TA5 Control Unit=TA5 Steuereinheit
+TA5 SSD=TA5 SSD
+
 ##[ teleport/teleport_pipe.lua ]##
 TA5 Teleport Block Liquids=TA5 Teleport Block Flüssigkeiten
 
@@ -1428,9 +1463,6 @@ Remote block error=Fehler entfernter Block
 
 ##[ teleport/teleport_tube.lua ]##
 TA5 Teleport Block Items=TA5 Teleport Block Gegenstände
-
-##[ tools/assembly_tool.lua ]##
-TechAge Assembly Tool=TechAge Montagewerkzeug
 
 ##[ tools/cordless_screwdriver.lua ]##
 TechAge Cordless Screwdriver=TechAge Akkuschrauber
@@ -1448,7 +1480,6 @@ TechAge Info Tool (use @= read status info)=TechAge Info Werkzeug
 TA3 Drill Pipe Wrench=TA3 Bohrgestängezange
 
 ##[ tools/screwdriver.lua ]##
-Use the cordless screwdriver to place it! (item must be in hotbar slot 1)=Benutze den Akkuschrauber zum Setzen! (Item muss in Hotbar-Slot 1 liegen)
 Block alignment stored!=Blockausrichtung gespeichert!
 Techage Screwdriver@n(See: TA3 > Tools)=Techage Schraubendreher@n(Siehe: TA3 > Werkzeuge)
 
@@ -1471,31 +1502,13 @@ TA4 Wind Turbine Signal Lamp=TA4 Windkraftanlagenlampe
 
 ##### not used anymore #####
 
+Power Source=Stromquelle
+Axle Power Source=Achsenkraftquelle
+Ele Power Source=Ele Kraftquelle
+TechAge Assembly Tool=TechAge Montagewerkzeug
 Test Chest=Testkiste
 Test Mini Tank=Testminitank
 Test Generator=Test Generator
 Test Storage=Test Speicher
 TA3 Detector=TA3 Detektor
 output: Empty @1 or @2 with @3 expected=Leeres/Leerer @1 oder @2 mit @3 erwartet
-
-##[ ta5_nodes/ta5_digitizer.lua ]##
-TA5 Digitizer=TA5 Digitizer
-TA5 Control Unit=TA5 Steuereinheit
-TA5 SSD=TA5 SSD
-Control,Storage=Steuerung,Speicher
-Configured@nItem=Konfiguriertes@nItem
-no configured item=kein Item konfiguriert
-No configured item=Kein Item konfiguriert
-Invalid item type=Ungültiger Item-Typ
-Item not storable (not stackable, has metadata, or is worn)=Item nicht speicherbar (nicht stapelbar, hat Metadaten oder ist beschädigt)
-Wrong item returned: expected @1, got @2=Falsches Item zurückgegeben: erwartet @1, erhalten @2
-[Digitizer] Storage not empty! Empty the storage first.=[Digitizer] Speicher nicht leer! Speicher zuerst leeren.
-[Digitizer] Stop the Digitizer first!=[Digitizer] Digitizer zuerst stoppen.[Digitizer] Speicher nicht leer! Bitte zuerst den Speicher leeren.
-
-##[ logic/book.lua ]##
-TA4 Book=TA4 Buch
-Title:=Titel:
-Numbers=Nummern
-Notes=Notizen
-Save=Speichern
-Close=Schließen

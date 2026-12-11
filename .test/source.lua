@@ -28,7 +28,7 @@ local CYCLE_TIME = 2
 local PWR_PERF = 100
 
 local function formspec(self, pos, nvm)
-	return techage.generator_formspec(self, pos, nvm, S("Power Source"), nvm.provided, PWR_PERF)
+	return techage.generator_formspec(self, pos, nvm, "Power Source", nvm.provided, PWR_PERF)
 end
 
 -- Axles texture animation
@@ -183,7 +183,7 @@ local function get_generator_data(pos, outdir, tlib2)
 end
 
 minetest.register_node("techage:t2_source", {
-	description = S("Axle Power Source"),
+	description = "Axle Power Source",
 	tiles = {
 		-- up, down, right, left, back, front
 		"techage_filling_ta2.png^techage_frame_ta2_top.png",
@@ -206,7 +206,7 @@ minetest.register_node("techage:t2_source", {
 })
 
 minetest.register_node("techage:t4_source", {
-	description = S("Ele Power Source"),
+	description = "Ele Power Source",
 	tiles = {
 		-- up, down, right, left, back, front
 		"techage_filling_ta4.png^techage_frame_ta4_top.png",
@@ -251,7 +251,7 @@ control.register_nodes({"techage:t4_source"}, {
 				local nvm = techage.get_nvm(pos)
 				local meta = M(pos)
 				return {
-					type = S("Ele Power Source"),
+					type = "Ele Power Source",
 					number = meta:get_string("node_number") or "",
 					running = nvm.running or false,
 					available = PWR_PERF,

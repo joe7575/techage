@@ -17,6 +17,7 @@ TA4 Protected Chest=
 
 ##[ basic_machines/chest.lua ]##
 ##[ basis/submenu.lua ]##
+##[ logic/book.lua ]##
 ##[ logic/button.lua ]##
 ##[ logic/command_converter.lua ]##
 ##[ logic/detector.lua ]##
@@ -103,6 +104,9 @@ Max. number of active quarries reached!=
 area is protected=
 finished=
 
+##[ basic_machines/recipe_adapter.lua ]##
+TA4 Recipe Adapter=
+
 ##[ basic_machines/recipeblock.lua ]##
 TA4 Recipe Block=
 
@@ -112,11 +116,6 @@ Recipe=
 
 ##[ basic_machines/recycler.lua ]##
 Recycler=
-
-##[ basic_machines/source.lua ]##
-Power Source=
-Axle Power Source=
-Ele Power Source=
 
 ##[ basic_machines/ta4_chest.lua ]##
 TA4 8x2000 Chest=
@@ -216,6 +215,9 @@ To add liquids punch@nthe tank@nwith a liquid container=
 Liquid Tank=
 Allow public access to the tank=
 
+##[ basis/pack_lib.lua ]##
+Use the cordless screwdriver to place it! (item must be in hotbar slot 1)=
+
 ##[ basis/recipe_lib.lua ]##
 ##[ chemistry/ta4_reactor.lua ]##
 Catalyst=
@@ -234,6 +236,9 @@ Block @1 connected to @2 at pos. @3=
 server not connected=
 Connected=
 Distance > @1 blocks=
+
+##[ basis/teleport.lua ]##
+##[ fusion_reactor/controller.lua ]##
 Ex-points missing (@1 < @2)=
 
 ##[ basis/tube_wall_entry.lua ]##
@@ -483,10 +488,10 @@ TA5 Fusion Reactor Nucleus=
 ##[ fusion_reactor/ta5_pump.lua ]##
 Operation=
 Pump direction=
-TA5 Pump=
-blocked: destination full or not connected=
 Coolant=
 Amount of isobutane in the cooling system=
+TA5 Pump=
+blocked: destination full or not connected=
 
 ##[ fusion_reactor/ta5_pump.lua ]##
 ##[ liquids/pump.lua ]##
@@ -508,7 +513,6 @@ Electricity=
 
 ##[ hydrogen/electrolyzer.lua ]##
 ##[ hydrogen/nitrogen.lua ]##
-Storage full=
 Turnoff point reached=
 Maximum power consumption [ku]=
 Maximum possible@ncurrent consumption=
@@ -516,6 +520,11 @@ Current limitation=
 Configurable value@nfor the current limit=
 Turnoff point=
 If the charge of the storage@nsystem falls below the configured value,@nthe block switches off=
+
+##[ hydrogen/electrolyzer.lua ]##
+##[ hydrogen/nitrogen.lua ]##
+##[ ta5_nodes/ta5_digitizer.lua ]##
+Storage full=
 
 ##[ hydrogen/fuelcell.lua ]##
 Fuel Cell=
@@ -755,6 +764,8 @@ TA4 LED Street Lamp Arm=
 
 ##[ liquids/ammonia.lua ]##
 TA4 Ammonia=
+Ammonia Cylinder Small=
+Ammonia Cylinder Large=
 
 ##[ liquids/filler.lua ]##
 Liquid Filler=
@@ -817,6 +828,13 @@ TA3 Terminal=
 ##[ move_controller/flycontroller.lua ]##
 ##[ move_controller/movecontroller.lua ]##
 Operational mode=
+
+##[ logic/book.lua ]##
+TA4 Book=
+Numbers=
+Notes=
+Title:=
+Close=
 
 ##[ logic/button.lua ]##
 Button or switch=
@@ -1419,6 +1437,23 @@ TA4 Laser Beam Receiver=
 ##[ ta4_power/transformer.lua ]##
 TA4 Isolation Transformer=
 
+##[ ta5_nodes/ta5_digitizer.lua ]##
+TA5 Digitizer=
+Control,Storage=
+Configured@nItem=
+Needs @1 ku power=
+pull=
+push=
+no configured item=
+No configured item=
+Wrong item returned: expected @1, got @2=
+Invalid item type=
+Item not storable (not stackable, has metadata, or is worn)=
+[Digitizer] Stop the Digitizer first!=
+[Digitizer] Storage not empty! Empty the storage first.=
+TA5 Control Unit=
+TA5 SSD=
+
 ##[ teleport/teleport_pipe.lua ]##
 TA5 Teleport Block Liquids=
 
@@ -1428,9 +1463,6 @@ Remote block error=
 
 ##[ teleport/teleport_tube.lua ]##
 TA5 Teleport Block Items=
-
-##[ tools/assembly_tool.lua ]##
-TechAge Assembly Tool=
 
 ##[ tools/cordless_screwdriver.lua ]##
 TechAge Cordless Screwdriver=
@@ -1448,7 +1480,6 @@ TechAge Info Tool (use @= read status info)=
 TA3 Drill Pipe Wrench=
 
 ##[ tools/screwdriver.lua ]##
-Use the cordless screwdriver to place it! (item must be in hotbar slot 1)=
 Block alignment stored!=
 Techage Screwdriver@n(See: TA3 > Tools)=
 
@@ -1467,25 +1498,3 @@ TA4 Rotor Blade=
 
 ##[ wind_turbine/signallamp.lua ]##
 TA4 Wind Turbine Signal Lamp=
-
-##[ ta5_nodes/ta5_digitizer.lua ]##
-TA5 Digitizer=
-TA5 Control Unit=
-TA5 SSD=
-Control,Storage=
-Configured@nItem=
-no configured item=
-No configured item=
-Invalid item type=
-Item not storable (not stackable, has metadata, or is worn)=
-Wrong item returned: expected @1, got @2=
-[Digitizer] Storage not empty! Empty the storage first.=
-[Digitizer] Stop the Digitizer first!=
-
-##[ logic/book.lua ]##
-TA4 Book=
-Title:=
-Numbers=
-Notes=
-Save=
-Close=

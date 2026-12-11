@@ -17,6 +17,7 @@ TA4 Protected Chest=TA4 Защищенный сундук
 
 ##[ basic_machines/chest.lua ]##
 ##[ basis/submenu.lua ]##
+##[ logic/book.lua ]##
 ##[ logic/button.lua ]##
 ##[ logic/command_converter.lua ]##
 ##[ logic/detector.lua ]##
@@ -96,11 +97,15 @@ Start level=Начальный высота
 Digging depth=Глубина копания
 Hole size=Глубина ямы
 inventory full=инвентарь заполнен
+Max. number of active quarries reached!=
 
 ##[ basic_machines/quarry.lua ]##
 ##[ basic_machines/waterremover.lua ]##
 area is protected=зона защищена
 finished=готово
+
+##[ basic_machines/recipe_adapter.lua ]##
+TA4 Recipe Adapter=
 
 ##[ basic_machines/recipeblock.lua ]##
 TA4 Recipe Block=TA4 Блок рецепта
@@ -111,11 +116,6 @@ Recipe=Рецепт
 
 ##[ basic_machines/recycler.lua ]##
 Recycler=Переработчик
-
-##[ basic_machines/source.lua ]##
-Power Source=Источник энергии
-Axle Power Source=Источник механической энергии
-Ele Power Source=Источник электроэнергии
 
 ##[ basic_machines/ta4_chest.lua ]##
 TA4 8x2000 Chest=TA4 8x2000 Сундук
@@ -215,6 +215,9 @@ To add liquids punch@nthe tank@nwith a liquid container=Чтобы добави�
 Liquid Tank=Резервур для жидкости
 Allow public access to the tank=Разрешить публичный доступ к резервуару
 
+##[ basis/pack_lib.lua ]##
+Use the cordless screwdriver to place it! (item must be in hotbar slot 1)=
+
 ##[ basis/recipe_lib.lua ]##
 ##[ chemistry/ta4_reactor.lua ]##
 Catalyst=Катализатор
@@ -233,6 +236,9 @@ Block @1 connected to @2 at pos. @3=
 server not connected=сервер не соединен
 Connected=Соединен
 Distance > @1 blocks=Расстояние > @1 блоков
+
+##[ basis/teleport.lua ]##
+##[ fusion_reactor/controller.lua ]##
 Ex-points missing (@1 < @2)=Очки опыта отсутствуют (@1 < @2)
 
 ##[ basis/tube_wall_entry.lua ]##
@@ -482,10 +488,10 @@ TA5 Fusion Reactor Nucleus=TA5 Ядро термоядерного реакто�
 ##[ fusion_reactor/ta5_pump.lua ]##
 Operation=Операция
 Pump direction=Направление перекачки
-TA5 Pump=TA5 Насос
-blocked: destination full or not connected=
 Coolant=Хладагент
 Amount of isobutane in the cooling system=Количество изобутана в системе охлаждения
+TA5 Pump=TA5 Насос
+blocked: destination full or not connected=
 
 ##[ fusion_reactor/ta5_pump.lua ]##
 ##[ liquids/pump.lua ]##
@@ -507,7 +513,6 @@ Electricity=Электричество
 
 ##[ hydrogen/electrolyzer.lua ]##
 ##[ hydrogen/nitrogen.lua ]##
-Storage full=Хранилище заполнено
 Turnoff point reached=Достигнута точка выключения
 Maximum power consumption [ku]=Максимальное потребление энергии [кВт]
 Maximum possible@ncurrent consumption=Максимально возможное@nпотребление тока
@@ -515,6 +520,11 @@ Current limitation=Текущие ограничения
 Configurable value@nfor the current limit=Настраиваемое значение@nдля текущего лимита
 Turnoff point=Точка выключения
 If the charge of the storage@nsystem falls below the configured value,@nthe block switches off=Если заряд в хранилище@nпадает ниже указанной точки то@nблок выключается
+
+##[ hydrogen/electrolyzer.lua ]##
+##[ hydrogen/nitrogen.lua ]##
+##[ ta5_nodes/ta5_digitizer.lua ]##
+Storage full=Хранилище заполнено
 
 ##[ hydrogen/fuelcell.lua ]##
 Fuel Cell=Топливный элемент
@@ -754,6 +764,8 @@ TA4 LED Street Lamp Arm=TA4 Кронштейн для уличной свето�
 
 ##[ liquids/ammonia.lua ]##
 TA4 Ammonia=
+Ammonia Cylinder Small=
+Ammonia Cylinder Large=
 
 ##[ liquids/filler.lua ]##
 Liquid Filler=Заполнитель жидкостью
@@ -816,6 +828,13 @@ TA3 Terminal=TA3 Терминал
 ##[ move_controller/flycontroller.lua ]##
 ##[ move_controller/movecontroller.lua ]##
 Operational mode=Рабочий режим
+
+##[ logic/book.lua ]##
+TA4 Book=Книга TA4
+Numbers=Номера
+Notes=Заметки
+Title:=Название:
+Close=Закрыть
 
 ##[ logic/button.lua ]##
 Button or switch=Кнопка или выключатель
@@ -1418,6 +1437,23 @@ TA4 Laser Beam Receiver=TA4 Приемник лазерного луча
 ##[ ta4_power/transformer.lua ]##
 TA4 Isolation Transformer=TA4 Изолирующий трансформатор
 
+##[ ta5_nodes/ta5_digitizer.lua ]##
+TA5 Digitizer=
+Control,Storage=
+Configured@nItem=
+Needs @1 ku power=
+pull=
+push=
+no configured item=
+No configured item=
+Wrong item returned: expected @1, got @2=Возвращён неверный предмет: ожидался @1, получен @2
+Invalid item type=
+Item not storable (not stackable, has metadata, or is worn)=Предмет нельзя сохранить (не стакается, имеет метаданные или изношен)
+[Digitizer] Stop the Digitizer first!=
+[Digitizer] Storage not empty! Empty the storage first.=[Диджиттайзер] Хранилище не пусто! Сначала очистите хранилище.
+TA5 Control Unit=
+TA5 SSD=
+
 ##[ teleport/teleport_pipe.lua ]##
 TA5 Teleport Block Liquids=TA5 Телепортатор жидкостей
 
@@ -1428,8 +1464,8 @@ Remote block error=Ошибка удаленного блока
 ##[ teleport/teleport_tube.lua ]##
 TA5 Teleport Block Items=TA5 Телепортатор предметов
 
-##[ tools/assembly_tool.lua ]##
-TechAge Assembly Tool=TechAge Инструмент для сборки
+##[ tools/cordless_screwdriver.lua ]##
+TechAge Cordless Screwdriver=
 
 ##[ tools/end_wrench.lua ]##
 Biome=Биом
@@ -1466,18 +1502,11 @@ TA4 Wind Turbine Signal Lamp=TA4 Сигнальная лампа ветряно�
 
 ##### not used anymore #####
 
+Power Source=Источник энергии
+Axle Power Source=Источник механической энергии
+Ele Power Source=Источник электроэнергии
+TechAge Assembly Tool=TechAge Инструмент для сборки
 output: silo expected=Выход: требуется бункер
 output: tank expected=Выход: требуется резервуар
 waste: silo expected=отходы: требуется бункер
 waste: tank expected=отходы: требуется резервуар
-Item not storable (not stackable, has metadata, or is worn)=Предмет нельзя сохранить (не стакается, имеет метаданные или изношен)
-Wrong item returned: expected @1, got @2=Возвращён неверный предмет: ожидался @1, получен @2
-[Digitizer] Storage not empty! Empty the storage first.=[Диджиттайзер] Хранилище не пусто! Сначала очистите хранилище.
-
-##[ logic/book.lua ]##
-TA4 Book=Книга TA4
-Title:=Название:
-Numbers=Номера
-Notes=Заметки
-Save=Сохранить
-Close=Закрыть
