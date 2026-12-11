@@ -28,8 +28,8 @@ TA4 Protected Chest=TA4 Coffre protégé
 Save=Sauvegarder
 
 ##[ basic_machines/concentrator.lua ]##
-Tube Concentrator=
-TA4 Tube Concentrator=
+Tube Concentrator=Concentrateur de tubes
+TA4 Tube Concentrator=TA4 Concentrateur de tubes
 
 ##[ basic_machines/distributor.lua ]##
 blocking mode=mode de blocage
@@ -40,14 +40,14 @@ High Performance Distributor=Distributeur haute performance
 
 ##[ basic_machines/electronic_fab.lua ]##
 Electronic Fab=Fab électronique
-TA2 Ele Fab=
-TA3 Ele Fab=
-TA4 Ele Fab=
+TA2 Ele Fab=TA2 Fabrique d'électronique
+TA3 Ele Fab=TA3 Fabrique d'électronique
+TA4 Ele Fab=TA4 Fab électronique
 
 ##[ basic_machines/forceload.lua ]##
-Block at pos=
-Area from=
-Area to=
+Block at pos=Bloc à la position
+Area from=Début de la zone
+Area to=Fin de la zone
 List of your Forceload Blocks:=Liste de vos blocs de forceload :
 loaded=chargé
 Punch the block to make the area visible.=Frappez le bloc pour rendre la zone visible.
@@ -58,7 +58,7 @@ Show all forceload blocks in a 64x64x64 range=Afficher tous les blocs de forcelo
 
 ##[ basic_machines/forceload.lua ]##
 ##[ basis/teleport.lua ]##
-Status=
+Status=Statut
 
 ##[ basic_machines/gravelrinser.lua ]##
 Gravel Rinser=Rinceur de gravier
@@ -72,50 +72,50 @@ TA4 Gravel Sieve=Tamis à gravier TA4
 
 ##[ basic_machines/grinder.lua ]##
 Grinder=Broyeur
-TA1 Mill Base=
+TA1 Mill Base=TA1 Base de moulin
 Grinding=Broyage
-Milling=
+Milling=Mouture
 
 ##[ basic_machines/liquidsampler.lua ]##
-Liquid Sampler=
+Liquid Sampler=Échantillonneur de liquide
 
 ##[ basic_machines/liquidsampler.lua ]##
 ##[ liquids/waterpump.lua ]##
-no usable water=
+no usable water=Pas d'eau utilisable
 
 ##[ basic_machines/pusher.lua ]##
-Number of items=
-Number of items that are allowed to be pushed=
-Pusher=
-Optionally configure@nthe pusher with one item=
+Number of items=Nombre d'objets
+Number of items that are allowed to be pushed=Nombre d'objets pouvant être poussés
+Pusher=Poussoir
+Optionally configure@nthe pusher with one item=Configurer si nécessaire@nle pousseur avec un objet
 
 ##[ basic_machines/quarry.lua ]##
 Start level @= 0@nmeans the same level@nas the quarry is placed=
-Quarry=
-Start level=
-Digging depth=
-Hole size=
-inventory full=
+Quarry=Carrière
+Start level=Niveau de départ
+Digging depth=Profondeur de creusement
+Hole size=Taille du trou
+inventory full=inventaire plein
 
 ##[ basic_machines/quarry.lua ]##
 ##[ basic_machines/waterremover.lua ]##
-area is protected=
-finished=
+area is protected=zone protégée
+finished=terminé
 
 ##[ basic_machines/recipeblock.lua ]##
-TA4 Recipe Block=
+TA4 Recipe Block=TA4 Bloc de recette
 
 ##[ basic_machines/recipeblock.lua ]##
 ##[ basis/recipe_lib.lua ]##
-Recipe=
+Recipe=Recette
 
 ##[ basic_machines/recycler.lua ]##
-Recycler=
+Recycler=Recycleur
 
 ##[ basic_machines/source.lua ]##
-Power Source=
-Axle Power Source=
-Ele Power Source=
+Power Source=Source d'énergie
+Axle Power Source=Source d'énergie à axe
+Ele Power Source=Source d'énergie électrique
 
 ##[ basic_machines/ta4_chest.lua ]##
 TA4 8x2000 Chest=TA4 Coffre 8x2000
@@ -124,30 +124,30 @@ Unlock connected chest@nif all slots are below 2000=Déverrouiller le coffre con
 Size=Taille
 Never completely empty the slots@nwith the pusher to keep the item assignment=Ne jamais vider complètement les slots@n avec le pousseur pour conserver l'affectation des articles
 right to left=de droite à gauche
-Empty the slots always @nfrom right to left=
+Empty the slots always @nfrom right to left=Vider toujours les emplacements @nde la droite vers la gauche
 
 ##[ basic_machines/ta4_chest.lua ]##
 ##[ basis/liquid_lib.lua ]##
 keep assignment=garder l'affectation
 
 ##[ basic_machines/ta4_injector.lua ]##
-Switch to pull mode @nto pull items out of inventory slots @naccording the injector configuration=
+Switch to pull mode @nto pull items out of inventory slots @naccording the injector configuration=Basculer en mode extraction @npour retirer les objets des emplacements d'inventaire @nselon la configuration de l'injecteur
 Injector=Injecteur
-Configure up to 8 items @nto be pushed by the injector=
-pull mode=
+Configure up to 8 items @nto be pushed by the injector=Configurer jusqu'à 8 objets @nà pousser par l'injecteur
+pull mode=mode d'extraction
 
 ##[ basic_machines/ta5_chest.lua ]##
-TA5 Hyperloop Chest=
+TA5 Hyperloop Chest=TA5 Coffre Hyperloop
 
 ##[ basic_machines/waterremover.lua ]##
-Water Remover=
-Area size=
-Area where the water is to be removed=
-Area depth=
-Depth of the area where the water is to be removed (1-80)=
-Current depth=
-Current working depth of the water remover=
-tank full=
+Water Remover=Éliminateur d'eau
+Area size=Taille de la zone
+Area where the water is to be removed=Zone où l'eau doit être retirée
+Area depth=Profondeur de la zone
+Depth of the area where the water is to be removed (1-80)=Profondeur de la zone où l'eau doit être retirée (1-80)
+Current depth=Profondeur actuelle
+Current working depth of the water remover=Profondeur de travail actuelle de l'extracteur d'eau
+tank full=Réservoir plein
 
 ##[ basis/assemble.lua ]##
 ##[ basis/firebox_lib.lua ]##
@@ -163,86 +163,86 @@ To add water punch@nthe boiler@nwith a water bucket=Pour ajouter de l'eau percut
 water temperature=température de l'eau
 
 ##[ basis/counting.lua ]##
-[techage] The limit for 'number of commands per minute' has been exceeded.=
-is allowed. Current value is=
-Your current value is=
-per minute=
-is allowed=
+[techage] The limit for 'number of commands per minute' has been exceeded.=[techage] La limite de 'nombre de commandes par minute' a été dépassée.
+is allowed. Current value is=est autorisé. La valeur actuelle est
+Your current value is=Votre valeur actuelle est
+per minute=par minute
+is allowed=est autorisé
 
 ##[ basis/firebox_lib.lua ]##
-Firebox=
+Firebox=Boîte à feu
 
 ##[ basis/fly_lib.lua ]##
-Stopped=
-Error: Max. length of the flight route exceeded by @1 blocks !!=
-No valid node at the start position=
-No valid destination position=
-Start position is protected=
-Destination position is protected=
-Running=
-No valid start position=
+Stopped=Arrêté
+Error: Max. length of the flight route exceeded by @1 blocks !!=Erreur : La longueur maximale de la route de vol a été dépassée de @1 blocs !
+No valid node at the start position=Aucun nœud valide à la position de départ
+No valid destination position=Aucune position de destination valide
+Start position is protected=La position de départ est protégée
+Destination position is protected=La position de destination est protégée
+Running=En cours
+No valid start position=Aucune position de départ valide
 
 ##[ basis/fly_lib.lua ]##
 ##[ move_controller/flycontroller.lua ]##
-Error: Invalid path !!=
+Error: Invalid path !!=Erreur : Chemin invalide !!
 
 ##[ basis/fly_lib2.lua ]##
-Invalid node=
+Invalid node=Nœud invalide
 
 ##[ basis/fuel_lib.lua ]##
-To add fuel punch@nthis block@nwith a fuel container=
+To add fuel punch@nthis block@nwith a fuel container=Pour ajouter du carburant, frappez@nce bloc@navec un récipient de carburant
 Fuel Menu=Menu Carburant
 
 ##[ basis/hyperloop.lua ]##
 ##[ basis/teleport.lua ]##
-connected to=
-Enter a block name or select an existing one=
-Block name=
-Connection name for this block=
-Remote name=
-Connection name of the remote block=
+connected to=connecté à
+Enter a block name or select an existing one=Entrez un nom de bloc ou sélectionnez-en un existant
+Block name=Nom du bloc
+Connection name for this block=Nom de la connexion pour ce bloc
+Remote name=Nom de l'appareil distant
+Connection name of the remote block=Nom de connexion du bloc distant
 
 ##[ basis/hyperloop.lua ]##
 ##[ basis/teleport.lua ]##
 ##[ lua_controller/sensorchest.lua ]##
-not connected=
+not connected=Non connecté
 
 ##[ basis/lib.lua ]##
-Block has an@nadditional wrench menu=
+Block has an@nadditional wrench menu=Le bloc a un@nmenu de configuration supplémentaire (clé)
 
 ##[ basis/liquid_lib.lua ]##
-To add liquids punch@nthe tank@nwith a liquid container=
-Liquid Tank=
-Allow public access to the tank=
+To add liquids punch@nthe tank@nwith a liquid container=Pour ajouter des liquides, frappez@nle réservoir@navec un récipient de liquide
+Liquid Tank=Réservoir de liquide
+Allow public access to the tank=Permettre l'accès public au réservoir
 
 ##[ basis/recipe_lib.lua ]##
 ##[ chemistry/ta4_reactor.lua ]##
-Catalyst=
+Catalyst=Catalyseur
 
 ##[ basis/submenu.lua ]##
-Note: You can't change any values while the block is running!=
-Refresh=
+Note: You can't change any values while the block is running!=Remarque: Vous ne pouvez pas modifier les valeurs tant que le bloc est en cours d'exécution!
+Refresh=Rafraîchir
 
 ##[ basis/submenu.lua ]##
 ##[ logic/sequencer2.lua ]##
-Cancel=
+Cancel=Annuler
 
 ##[ basis/teleport.lua ]##
-Connection status=
-Block @1 connected to @2 at pos. @3=
-server not connected=
-Connected=
-Distance > @1 blocks=
-Ex-points missing (@1 < @2)=
+Connection status=statut de connexion
+Block @1 connected to @2 at pos. @3=Bloc @1 connecté à @2 à la position @3
+server not connected=Serveur non connecté
+Connected=Connecté
+Distance > @1 blocks=Distance > @1 blocs
+Ex-points missing (@1 < @2)=Points d'expérience manquants (@1 < @2)
 
 ##[ basis/tube_wall_entry.lua ]##
 Tube Wall Entry=Entrée murale du tube 
 
 ##[ basis/tubes.lua ]##
-TechAge Tube=
+TechAge Tube=TechAge Tube
 
 ##[ basis/tubes_ta4.lua ]##
-TA4 Tube=
+TA4 Tube=TA4 Tube de transport
 
 ##[ basis/windturbine_lib.lua ]##
 [TA4 Wind Turbine]=[TA4 Éolienne]
@@ -250,7 +250,7 @@ This is not the surface of the ocean!=Ce n'est pas la surface de l'océan!
 This is no ocean water!=Ce n'est pas de l'eau de mer!
 This is a=Il s'agit d'un
 biome and no ocean!=un biome et pas d'océan!
-Here is not enough wind@n(A free air space of 41x41x21 m is necessary)!=
+Here is not enough wind@n(A free air space of 41x41x21 m is necessary)!=Il n'y a pas assez de vent@n(un espace aérien libre de 41x41x21 m est nécessaire) !
 Here is not enough water (41x41 m)!=Ici, il n'y a pas assez d'eau (41x41 m)!
 The next wind turbines is too close!=La prochaine éolienne est trop proche!
 is a suitable place for a wind turbine!=est un endroit approprié pour une éolienne!
@@ -267,10 +267,10 @@ reactor defect=défaut du réacteur
 reactor defect or no power=défaut du réacteur ou absence de courant
 catalyst missing=catalyseur manquant
 wrong catalyst=mauvais catalyseur
-output: Invalid recipe=
-silo=
-tank=
-output: A @1 is required for @2=
+output: Invalid recipe=sortie : Recette invalide
+silo=silo
+tank=réservoir
+output: A @1 is required for @2=sortie : Un @1 est requis pour @2
 reactor has no power=Le réacteur n'a pas de courant
 TA4 Doser=TA4 Doseur
 
@@ -305,8 +305,8 @@ TA3 Boiler Top=TA3 Chaudière du haut
 TA3 Cooler=TA3 Refroidisseur
 
 ##[ coal_power_station/firebox.lua ]##
-TA3 Power Station Firebox=
-TA3 Coal Power Station Firebox=
+TA3 Power Station Firebox=TA3 Foyer de centrale
+TA3 Coal Power Station Firebox=TA3 Foyer de centrale à charbon
 
 ##[ coal_power_station/generator.lua ]##
 TA3 Generator=Générateur TA3
@@ -316,44 +316,44 @@ TA3 Generator=Générateur TA3
 Generator=Générateur
 
 ##[ coal_power_station/oilfirebox.lua ]##
-TA3 Power Station Oil Burner=
+TA3 Power Station Oil Burner=TA3 Brûleur à fioul de centrale
 
 ##[ coal_power_station/turbine.lua ]##
 TA3 Turbine=Turbine TA3
 
 ##[ collider/cooler.lua ]##
-TA4 Collider Cooler=
+TA4 Collider Cooler=TA4 Refroidisseur du collisionneur
 
 ##[ collider/detector.lua ]##
-TA4 Collider Detector Core=
-TA4 Collider Detector=
+TA4 Collider Detector Core=TA4 Noyau du détecteur du collisionneur
+TA4 Collider Detector=TA4 Détecteur du collisionneur
 
 ##[ collider/inlets.lua ]##
-TA4 Collider Tube Input=
-TA4 Collider Pipe Input=
-TA4 Collider Pipe Output=
-TA4 Collider Cable Input=
+TA4 Collider Tube Input=TA4 Entrée de tube du collisionneur
+TA4 Collider Pipe Input=TA4 Entrée de tuyau du collisionneur
+TA4 Collider Pipe Output=TA4 Sortie de tuyau du collisionneur
+TA4 Collider Cable Input=TA4 Entrée de câble du collisionneur
 
 ##[ collider/magnet.lua ]##
-TA4 Collider Steel Block=
-TA4 Collider Detector Magnet=
-TA4 Collider Magnet=
-TA4 Collider Magnet Base=
+TA4 Collider Steel Block=TA4 Bloc d'acier du collisionneur
+TA4 Collider Detector Magnet=TA4 Aimant du détecteur du collisionneur
+TA4 Collider Magnet=TA4 Aimant du collisionneur
+TA4 Collider Magnet Base=TA4 Base de l'aimant du collisionneur
 
 ##[ collider/vacuumtube.lua ]##
-TA4 Vacuum Tube=
+TA4 Vacuum Tube=TA4 Tube à vide
 
 ##[ collider/worker.lua ]##
-[TA4] Detector is being built!=
-[TA4] Detector is being removed!=
-Item list=
-Build detector=
-Remove detector=
-TA4 Collider Detector Worker=
+[TA4] Detector is being built!=[TA4] Le détecteur est en cours de construction !
+[TA4] Detector is being removed!=[TA4] Le détecteur est en cours de démontage !
+Item list=Liste des objets
+Build detector=Construire le détecteur
+Remove detector=Retirer le détecteur
+TA4 Collider Detector Worker=TA4 Travailleur du détecteur du collisionneur
 
 ##[ digtron/battery.lua ]##
 Digtron Battery=Batterie de Digtron
-Load=Charger
+Load=Charge
 Coal Equivalents=Équivalents charbon
 
 ##[ displays/display.lua ]##
@@ -362,57 +362,57 @@ Display no: =Afficher n° :
 TA4 Display XL=Affichage TA4 XL
 
 ##[ displays/display2.lua ]##
-TA4 Display II=
-Select resolution of the display in characters x lines=
-Text color=
-Select color of the screen text (0..63)@nSee chat command '/ta_color64'=
-Background color=
-Select color of the display background (0..63)@nSee chat command '/ta_color64'=
-TA4 Display II XXL inside=
-TA4 Display II XXL outside=
+TA4 Display II=TA4 Affichage II
+Select resolution of the display in characters x lines=Sélectionner la résolution de l'affichage en caractères x lignes
+Text color=Couleur du texte
+Select color of the screen text (0..63)@nSee chat command '/ta_color64'=Sélectionner la couleur du texte de l'écran (0..63)@nVoir la commande '/ta_color64'
+Background color=Couleur de fond
+Select color of the display background (0..63)@nSee chat command '/ta_color64'=Sélectionner la couleur de fond de l'affichage (0..63)@nVoir la commande '/ta_color64'
+TA4 Display II XXL inside=TA4 Affichage II XXL intérieur
+TA4 Display II XXL outside=TA4 Affichage II XXL extérieur
 
 ##[ displays/display2.lua ]##
 ##[ displays/monitor.lua ]##
-Resolution=
+Resolution=Résolution
 
 ##[ displays/monitor.lua ]##
-Select resolution of the monitor in characters x lines=
-Color=
-Select color of the screen text=
-TA3 CRT Monitor=
-TA3 CRT Monitor no:=
+Select resolution of the monitor in characters x lines=Sélectionner la résolution du moniteur en caractères x lignes
+Color=Couleur
+Select color of the screen text=Sélectionner la couleur du texte de l'écran
+TA3 CRT Monitor=TA3 Moniteur CRT
+TA3 CRT Monitor no:=TA3 Moniteur CRT n° :
 
 ##[ energy_storage/generator.lua ]##
 TA4 Generator=Générateur TA4
 
 ##[ energy_storage/heatexchanger1.lua ]##
-TA4 Heat Exchanger 1=
+TA4 Heat Exchanger 1=TA4 Échangeur thermique 1
 
 ##[ energy_storage/heatexchanger2.lua ]##
-TA4 Heat Exchanger=
-Power network connection error=
-wrong storage diameter=
-inlet/pipe error=
-did you check the plan?=
-TA4 Heat Exchanger 2=
+TA4 Heat Exchanger=TA4 Échangeur thermique
+Power network connection error=Erreur de connexion au réseau électrique
+wrong storage diameter=Diamètre de stockage incorrect
+inlet/pipe error=Erreur d'entrée/tuyau
+did you check the plan?=Avez-vous vérifié le schéma ?
+TA4 Heat Exchanger 2=TA4 Échangeur thermique 2
 
 ##[ energy_storage/heatexchanger2.lua ]##
 ##[ fusion_reactor/controller.lua ]##
 ##[ fusion_reactor/heatexchanger2.lua ]##
-No power=
+No power=Pas de puissance
 
 ##[ energy_storage/heatexchanger3.lua ]##
-TA4 Heat Exchanger 3=
+TA4 Heat Exchanger 3=TA4 Échangeur thermique 3
 
 ##[ energy_storage/inlet.lua ]##
-TA4 Pipe Inlet=
-one window maximum=
-wrong number of shell nodes=
-wrong number of gravel nodes=
-wrong diameter (should be 5, 7, or 9)=
+TA4 Pipe Inlet=TA4 Entrée de tuyau
+one window maximum=une fenêtre au maximum
+wrong number of shell nodes=nombre incorrect de nœuds de coque
+wrong number of gravel nodes=nombre incorrect de nœuds de gravier
+wrong diameter (should be 5, 7, or 9)=mauvais diamètre (devrait être 5, 7 ou 9)
 
 ##[ energy_storage/nodes.lua ]##
-TechAge Gravel=
+TechAge Gravel=TechAge Gravier
 
 ##[ energy_storage/turbine.lua ]##
 TA4 Turbine=Turbine TA4
@@ -424,80 +424,80 @@ TA3 Booster=TA3 Amplificateur
 TA3 Melting=TA3 Fonte
 
 ##[ furnace/firebox.lua ]##
-TA3 Furnace Oil Burner=
+TA3 Furnace Oil Burner=TA3 Brûleur à fioul de four
 
 ##[ furnace/furnace_top.lua ]##
-Pre-Assignment Input Inv.=
-Stack locations can be pre-assigned to specific items,@nto be filled only with those items.=
-Outp=
+Pre-Assignment Input Inv.=Pré-attribution de l'inventaire d'entrée
+Stack locations can be pre-assigned to specific items,@nto be filled only with those items.=Les emplacements peuvent être pré-attribués à des objets précis,@npour être remplis uniquement avec ces objets.
+Outp=Sortie
 no fuel or no power=pas de carburant ou pas d'électricité
 Furnace Top=Haut du fourneau
 
 ##[ furnace/heater.lua ]##
-TA4 Furnace Heater=
+TA4 Furnace Heater=TA4 Chauffage de four
 
 ##[ fusion_reactor/controller.lua ]##
-TA5 Fusion Reactor Controller=
-Nucleus detection error=
-Magnet detection error@n(@1% found / 100% expected)=
-Plasma ring shape error@n(@1% found / 100% expected)=
-Shell shape error@n(@1 of @2 magnets OK)=
-Cooling failed@n(@1 found / @2 expected)=
+TA5 Fusion Reactor Controller=TA5 Contrôleur du réacteur à fusion
+Nucleus detection error=Erreur de détection du noyau
+Magnet detection error@n(@1% found / 100% expected)=Erreur de détection d'aimant@n(@1% trouvé / 100% attendu)
+Plasma ring shape error@n(@1% found / 100% expected)=Erreur de forme de l'anneau de plasma@n(@1% trouvés / 100% attendus)
+Shell shape error@n(@1 of @2 magnets OK)=Erreur de forme de la coque@n(@1 sur @2 aimants OK)
+Cooling failed@n(@1 found / @2 expected)=Échec du refroidissement@n(@1 trouvés / @2 attendus)
 
 ##[ fusion_reactor/gas_pipe.lua ]##
-TA5 Pipe=
-TA5 Junction Pipe=
+TA5 Pipe=TA5 Tuyau
+TA5 Junction Pipe=TA5 Tuyau de jonction
 
 ##[ fusion_reactor/generator.lua ]##
-TA5 Generator=
-no steam=
+TA5 Generator=TA5 Générateur
+no steam=Pas de vapeur
 
 ##[ fusion_reactor/heatexchanger1.lua ]##
-TA5 Heat Exchanger 1=
+TA5 Heat Exchanger 1=TA5 Échangeur thermique 1
 
 ##[ fusion_reactor/heatexchanger2.lua ]##
-TA5 Heat Exchanger 2=
-Turbine error=
-Cooler error=
- Error!=
-Blue pipe connection error@n(@1 found / @2 expected)=
-Green pipe connection error@n(@1 found / @2 expected)=
-Blue pipe coolant missing@n(@1 found / @2 expected)=
-Green pipe coolant missing@n(@1 found / @2 expected)=
-Cooling test failed=
+TA5 Heat Exchanger 2=TA5 Échangeur thermique 2
+Turbine error=Erreur de turbine
+Cooler error=Erreur du refroidisseur
+ Error!= Erreur !
+Blue pipe connection error@n(@1 found / @2 expected)=Erreur de connexion du tuyau bleu@n(@1 trouvés / @2 attendus)
+Green pipe connection error@n(@1 found / @2 expected)=Erreur de connexion du tuyau vert@n(@1 trouvés / @2 attendus)
+Blue pipe coolant missing@n(@1 found / @2 expected)=Réfrigérant manquant dans le tuyau bleu@n(@1 trouvés / @2 attendus)
+Green pipe coolant missing@n(@1 found / @2 expected)=Réfrigérant manquant dans le tuyau vert@n(@1 trouvés / @2 attendus)
+Cooling test failed=Échec du test de refroidissement
 
 ##[ fusion_reactor/heatexchanger3.lua ]##
-TA5 Heat Exchanger 3=
+TA5 Heat Exchanger 3=TA5 Échangeur thermique 3
 
 ##[ fusion_reactor/magnet.lua ]##
-TA5 Fusion Reactor Magnet 1=
-TA5 Fusion Reactor Magnet 2=
-TA5 Fusion Reactor Magnet Blank=
-TA5 Fusion Reactor Magnet Shield=
+TA5 Fusion Reactor Magnet 1=TA5 Aimant 1 du réacteur à fusion
+TA5 Fusion Reactor Magnet 2=TA5 Aimant 2 du réacteur à fusion
+TA5 Fusion Reactor Magnet Blank=TA5 Ébauche d'aimant du réacteur à fusion
+TA5 Fusion Reactor Magnet Shield=TA5 Blindage d'aimant du réacteur à fusion
 
 ##[ fusion_reactor/shell.lua ]##
-TA5 Fusion Reactor Shell=
-TA5 Fusion Reactor Nucleus=
+TA5 Fusion Reactor Shell=TA5 Coque du réacteur à fusion
+TA5 Fusion Reactor Nucleus=TA5 Noyau du réacteur à fusion
 
 ##[ fusion_reactor/ta5_pump.lua ]##
-Operation=
-Pump direction=
-TA5 Pump=
-blocked: destination full or not connected=
+Operation=Fonctionnement
+Pump direction=Sens de pompage
+TA5 Pump=TA5 Pompe
+blocked: destination full or not connected=bloqué : destination pleine ou non connectée
 Coolant=Liquide de refroidissement
 Amount of isobutane in the cooling system=Quantité d'isobutane dans le circuit de refroidissement
 
 ##[ fusion_reactor/ta5_pump.lua ]##
 ##[ liquids/pump.lua ]##
-Total flow rate=
-Total flow rate in liquid units=
+Total flow rate=Débit total
+Total flow rate in liquid units=Débit total en unités de liquide
 
 ##[ fusion_reactor/turbine.lua ]##
-TA5 Turbine=
+TA5 Turbine=TA5 Turbine
 
 ##[ hydrogen/electrolyzer.lua ]##
 Electrolyzer=Électrolyseur
-TA4 Electrolyzer=
+TA4 Electrolyzer=TA4 Électrolyseur
 
 ##[ hydrogen/electrolyzer.lua ]##
 ##[ hydrogen/fuelcell.lua ]##
@@ -507,26 +507,26 @@ Electricity=Électricité
 
 ##[ hydrogen/electrolyzer.lua ]##
 ##[ hydrogen/nitrogen.lua ]##
-Storage full=
-Turnoff point reached=
-Maximum power consumption [ku]=
-Maximum possible@ncurrent consumption=
-Current limitation=
-Configurable value@nfor the current limit=
-Turnoff point=
-If the charge of the storage@nsystem falls below the configured value,@nthe block switches off=
+Storage full=Stockage plein
+Turnoff point reached=Point d'arrêt atteint
+Maximum power consumption [ku]=Consommation d'énergie maximale [ku]
+Maximum possible@ncurrent consumption=Consommation de courant@nmaximale possible
+Current limitation=Limitation de courant
+Configurable value@nfor the current limit=Valeur configurable@npour la limite de courant
+Turnoff point=Point d'arrêt
+If the charge of the storage@nsystem falls below the configured value,@nthe block switches off=Si la charge du système de stockage@ntombe en dessous de la valeur configurée,@nle bloc s'éteint
 
 ##[ hydrogen/fuelcell.lua ]##
 Fuel Cell=Cellules à combustible
-no hydrogen=
+no hydrogen=pas d'hydrogène
 TA4 Fuel Cell=Cellules à combustible TA4
 
 ##[ hydrogen/fuelcellstack.lua ]##
 TA4 Fuel Cell Stack=Empilement de cellules à combustible TA4
 
 ##[ hydrogen/nitrogen.lua ]##
-Nitrogen collector=
-TA4 Nitrogen collector=
+Nitrogen collector=Collecteur d'azote
+TA4 Nitrogen collector=TA4 Collecteur d'azote
 
 ##[ icta_controller/battery.lua ]##
 Battery=Batterie
@@ -544,43 +544,43 @@ Sieved Gravel=Gravier tamisé
 Compressed Gravel=Gravier compressé
 
 ##[ iron_age/hammer.lua ]##
-TA1 Stone Hammer (smash stone to gravel)=
-TA1 Bronze Hammer (smash stone to gravel)=
-TA1 Steel Hammer (smash stone to gravel)=
-TA1 Mese Hammer (smash stone to gravel)=
-TA1 Diamond Hammer (smash stone to gravel)=
-TA1 Meridium Hammer (smash stone to gravel)=
+TA1 Stone Hammer (smash stone to gravel)=TA1 Marteau en pierre (écraser la pierre en gravier)
+TA1 Bronze Hammer (smash stone to gravel)=TA1 Marteau en bronze (écraser la pierre en gravier)
+TA1 Steel Hammer (smash stone to gravel)=TA1 Marteau en acier (écraser la pierre en gravier)
+TA1 Mese Hammer (smash stone to gravel)=TA1 Marteau en mese (écraser la pierre en gravier)
+TA1 Diamond Hammer (smash stone to gravel)=TA1 Marteau en diamant (écraser la pierre en gravier)
+TA1 Meridium Hammer (smash stone to gravel)=TA1 Marteau en meridium (écraser la pierre en gravier)
 
 ##[ iron_age/lighter.lua ]##
-TA1 Lighter=
+TA1 Lighter=TA1 Briquet
 
 ##[ iron_age/meltingpot.lua ]##
-Menu,Recipes=
-Menu=
-Melting Guide=
-Heat=
+Menu,Recipes=Menu, Recettes
+Menu=Menu
+Melting Guide=Guide de fusion
+Heat=Chaleur
 Melting Pot active (heat@==
 Melting Pot inactive (heat@==
-TA1 Melting Pot=
+TA1 Melting Pot=TA1 Creuset
 Melting Pot inactive (heat@=0)=
-TA1 Melting=
-TA1 Burning=
+TA1 Melting=TA1 Fusion
+TA1 Burning=TA1 Brûlage
 
 ##[ iron_age/meltingpot.lua ]##
 ##[ tools/end_wrench.lua ]##
-Time=
+Time=Temps
 
 ##[ iron_age/meridium.lua ]##
-Meridium Pickaxe=
-Meridium Shovel=
-Meridium Axe=
-Meridium Sword=
+Meridium Pickaxe=Pioche en Meridium
+Meridium Shovel=Pelle en Meridium
+Meridium Axe=Hache en Meridium
+Meridium Sword=Épée en Meridium
 
 ##[ iron_age/recipes.lua ]##
-TA1 Iron Ingot=
-TA1 Iron Block=
-[Bucket] Lava can only be placed below sea level!=
-Flint and Iron=
+TA1 Iron Ingot=TA1 Lingot de fer
+TA1 Iron Block=TA1 Bloc de fer
+[Bucket] Lava can only be placed below sea level!=[Seau] La lave ne peut être placée qu'en dessous du niveau de la mer !
+Flint and Iron=Silex et fer
 
 ##[ items/aluminium.lua ]##
 Gibbsite Powder=Poudre Gibbsite
@@ -596,7 +596,7 @@ Baborium Ingot=Lingot de Baborium
 
 ##[ items/barrel.lua ]##
 Water=Eau
-River Water=
+River Water=Eau de rivière
 Water Barrel=Baril d'eau
 River Water Barrel=Baril d'eau de rivière
 empty=vide
@@ -630,10 +630,10 @@ Cement Block=Bloc de ciment
 Cement Powder=Poudre de ciment
 
 ##[ items/ceramic.lua ]##
-TA4 Ceramic Material=
-TA4 Furnace Ceramic=
-TA4 Round Ceramic=
-TA5 Ceramic Turbine=
+TA4 Ceramic Material=TA4 Matériau céramique
+TA4 Furnace Ceramic=TA4 Céramique de four
+TA4 Round Ceramic=TA4 Céramique ronde
+TA5 Ceramic Turbine=TA5 Turbine en céramique
 
 ##[ items/electronic.lua ]##
 TA3 Vacuum Tube=Tube à vide TA3
@@ -641,8 +641,8 @@ TA4 WLAN Chip=Puce WLAN TA4
 WLAN Chip=Puce WLAN
 TA4 RAM Chip=Puce RAM TA4
 TA4 LEDs=TA4 DEL
-TA5 AI Chip=
-TA5 AI Chip II=
+TA5 AI Chip=TA5 Puce IA
+TA5 AI Chip II=TA5 Puce IA II
 
 ##[ items/epoxy.lua ]##
 Epoxide Resin=Résine d'époxyde
@@ -650,66 +650,66 @@ Epoxide Resin Barrel=Baril de résine d'époxyde
 Epoxide Resin Canister=Résine époxyde en bidon
 
 ##[ items/gunpowder.lua ]##
-Gun Powder=
+Gun Powder=Poudre à canon
 
 ##[ items/hydrogen.lua ]##
-TA4 Hydrogen=
-Hydrogen Cylinder Small=
-Hydrogen Cylinder Large=
+TA4 Hydrogen=TA4 Hydrogène
+Hydrogen Cylinder Small=Cylindre d'hydrogène de petite taille
+Hydrogen Cylinder Large=Cylindre d'hydrogène de grande taille
 
 ##[ items/lye.lua ]##
-Lye=
-Lye Barrel=
-Lye Canister=
+Lye=Lessive
+Lye Barrel=Baril de lessive
+Lye Canister=Bidon de lessive
 
 ##[ items/oil.lua ]##
-Oil Source=
-Flowing Oil=
-TA3 Oil Barrel=
-TA3 Oil Canister=
+Oil Source=Source de pétrole
+Flowing Oil=Pétrole fluide
+TA3 Oil Barrel=TA3 Baril de pétrole
+TA3 Oil Canister=TA3 Bidon de pétrole
 
 ##[ items/petroleum.lua ]##
-TA3 Bitumen=
-TA3 Fuel Oil=
-TA3 Naphtha=
-TA3 Gasoline=
-TA4 Isobutane=
-TA3 Propane=
-Propane Cylinder Small=
-Propane Cylinder Large=
-Isobutane Cylinder Small=
-Isobutane Cylinder Large=
-TA3 Bitumen Barrel=
-TA3 Fuel Oil Barrel=
-TA3 Naphtha Barrel=
-TA3 Gasoline Barrel=
-TA3 Bitumen Canister=
-TA3 Fuel Oil Canister=
-TA3 Naphtha Canister=
-TA3 Gasoline Canister=
+TA3 Bitumen=TA3 Bitume
+TA3 Fuel Oil=TA3 Fioul
+TA3 Naphtha=TA3 Naphta
+TA3 Gasoline=TA3 Essence
+TA4 Isobutane=TA4 Isobutane
+TA3 Propane=TA3 Propane
+Propane Cylinder Small=Petite bouteille de propane
+Propane Cylinder Large=Grande bouteille de propane
+Isobutane Cylinder Small=Cylindre d'isobutane de petite taille
+Isobutane Cylinder Large=Cylindre d'isobutane de grande taille
+TA3 Bitumen Barrel=TA3 Baril de bitume
+TA3 Fuel Oil Barrel=TA3 Baril de fioul
+TA3 Naphtha Barrel=TA3 Baril de naphta
+TA3 Gasoline Barrel=TA3 Baril d'essence
+TA3 Bitumen Canister=TA3 Bidon de bitume
+TA3 Fuel Oil Canister=TA3 Bidon de fioul
+TA3 Naphtha Canister=TA3 Bidon de naphta
+TA3 Gasoline Canister=TA3 Bidon d'essence
 
 ##[ items/plastic.lua ]##
-Plastic Granules=
+Plastic Granules=Granulés de plastique
 
 ##[ items/powder.lua ]##
-Leave Powder=
-Needle Powder=
-Iron Powder=
-Clay Powder=
-Aluminum Powder=
-Silver Sandstone Powder=
-Graphite Powder=
+Leave Powder=Poudre de feuilles
+Needle Powder=Poudre d'aiguilles
+Iron Powder=Poudre de fer
+Clay Powder=Poudre d'argile
+Aluminum Powder=Poudre d'aluminium
+Silver Sandstone Powder=Poudre de grès argenté
+Graphite Powder=Poudre de graphite
 
 ##[ items/redstone.lua ]##
-Red Stone=
-Red Stone Brick=
-Red Stone Block=
+Red Stone=Pierre rouge
+Red Stone Brick=Brique de pierre rouge
+Red Stone Block=Bloc de pierre rouge
 
 ##[ items/silicon.lua ]##
-TA4 Silicon Wafer=
+TA4 Silicon Wafer=TA4 Tranche de silicium
 
 ##[ items/steelmat.lua ]##
-TechAge Steel Mat=
+TechAge Steel Mat=TechAge Natte d'acier
 
 ##[ items/usmium.lua ]##
 Usmium Nuggets=Pépites d'Usmium
@@ -722,67 +722,67 @@ TA Ceiling Lamp=TA Lampe de plafond
 TA4 LED Grow Light=Lumière a DEL pour culture TA4
 
 ##[ lamps/industriallamp1.lua ]##
-TA Industrial Lamp 1=
+TA Industrial Lamp 1=TA Lampe industrielle 1
 
 ##[ lamps/industriallamp2.lua ]##
-TA Industrial Lamp 2=
+TA Industrial Lamp 2=TA Lampe industrielle 2
 
 ##[ lamps/industriallamp3.lua ]##
-TA Industrial Lamp 3=
+TA Industrial Lamp 3=TA Lampe industrielle 3
 
 ##[ lamps/industriallamp4.lua ]##
-TA4 LED Industrial Lamp=
+TA4 LED Industrial Lamp=TA4 Lampe industrielle à DEL
 
 ##[ lamps/lampholder.lua ]##
-TA Lamp Holder White=
-TA Lamp Holder Aspen=
-TA Lamp Holder Acacia=
-TA Lamp Holder Apple=
-TA Lamp Holder Copper=
-TA Lamp Holder Gold=
+TA Lamp Holder White=TA Support de lampe blanc
+TA Lamp Holder Aspen=TA Support de lampe en tremble
+TA Lamp Holder Acacia=TA Support de lampe en acacia
+TA Lamp Holder Apple=TA Support de lampe en pommier
+TA Lamp Holder Copper=TA Support de lampe en cuivre
+TA Lamp Holder Gold=TA Support de lampe en or
 
 ##[ lamps/simplelamp.lua ]##
-TA Lamp=
+TA Lamp=TA Lampe
 
 ##[ lamps/streetlamp.lua ]##
-TA Street Lamp=
+TA Street Lamp=TA Lampadaire
 
 ##[ lamps/streetlamp2.lua ]##
-TA4 LED Street Lamp=
-TA4 LED Street Lamp Pole=
-TA4 LED Street Lamp Arm=
+TA4 LED Street Lamp=TA4 Lampadaire à DEL
+TA4 LED Street Lamp Pole=TA4 Mât de lampadaire à DEL
+TA4 LED Street Lamp Arm=TA4 Bras de lampadaire à DEL
 
 ##[ liquids/ammonia.lua ]##
-TA4 Ammonia=
+TA4 Ammonia=TA4 Ammoniac
 
 ##[ liquids/filler.lua ]##
-Liquid Filler=
+Liquid Filler=Remplisseur de liquide
 TA Liquid Filler=TA Remplisseur liquide
 
 ##[ liquids/liquid_pipe.lua ]##
-TA Pipe=
-TA Junction Pipe=
+TA Pipe=TA Tuyau
+TA Junction Pipe=TA Tuyau de jonction
 
 ##[ liquids/nitrogen.lua ]##
-TA4 Nitrogen=
-Nitrogen Cylinder Small=
-Nitrogen Cylinder Large=
+TA4 Nitrogen=TA4 Azote
+Nitrogen Cylinder Small=Cylindre d'azote de petite taille
+Nitrogen Cylinder Large=Cylindre d'azote de grande taille
 
 ##[ liquids/pipe_wall_entry.lua ]##
-TA3 Pipe Wall Entry=
+TA3 Pipe Wall Entry=TA3 Traversée de mur pour tuyau
 
 ##[ liquids/pump.lua ]##
-Number of units=
-Number of liquid units that are allowed to be pumped=
-TA3 Pump=
-TA4 Pump=
+Number of units=Nombre d'unités
+Number of liquid units that are allowed to be pumped=Nombre d'unités de liquide autorisées à être pompées
+TA3 Pump=TA3 Pompe
+TA4 Pump=TA4 Pompe
 
 ##[ liquids/silo.lua ]##
-TA3 Silo=
-TA4 Silo=
+TA3 Silo=TA3 Silo
+TA4 Silo=TA4 Silo
 
 ##[ liquids/ta5_tank.lua ]##
-TA5 Hyperloop Tank=
+TA5 Hyperloop Tank=TA5 Réservoir Hyperloop
 
 ##[ liquids/tank.lua ]##
 TA3 Tank=Citerne TA3
@@ -791,14 +791,14 @@ TA4 Tank=Citerne TA4
 
 ##[ liquids/valve.lua ]##
 TA Valve=TA Valve
-TA3 Valve=
+TA3 Valve=TA3 Vanne
 
 ##[ liquids/waterinlet.lua ]##
-Error: Not on sea level!=
-Error: No water available!=
-Error: No natural water!=
-Operational=
-TA4 Water Inlet=
+Error: Not on sea level!=Erreur : Pas au niveau de la mer !
+Error: No water available!=Erreur : Pas d'eau disponible !
+Error: No natural water!=Erreur : Pas d'eau naturelle !
+Operational=Opérationnel
+TA4 Water Inlet=TA4 Entrée d'eau
 
 ##[ liquids/waterpump.lua ]##
 Water Pump=Pompe à eau
@@ -806,32 +806,32 @@ TA4 Water Pump=TA4 Pompe à eau
 
 ##[ logic/basic_terminal.lua ]##
 ##[ logic/terminal.lua ]##
-Access allowed for=
-Friends are players for whom this area is not protected=
-Switch between TA3 terminal and BASIC computer=
+Access allowed for=Accès autorisé pour
+Friends are players for whom this area is not protected=Les amis sont les joueurs pour lesquels cette zone n'est pas protégée
+Switch between TA3 terminal and BASIC computer=Basculer entre le terminal TA3 et l'ordinateur BASIC
 TA3 Terminal=Terminal TA3
 
 ##[ logic/basic_terminal.lua ]##
 ##[ logic/terminal.lua ]##
 ##[ move_controller/flycontroller.lua ]##
 ##[ move_controller/movecontroller.lua ]##
-Operational mode=
+Operational mode=Mode de fonctionnement
 
 ##[ logic/button.lua ]##
-Button or switch=
-Command to be sent=
-Infotext=
-Change the block name (infotext)=
-Access:=
+Button or switch=Bouton ou interrupteur
+Command to be sent=Commande à envoyer
+Infotext=Texte d'info
+Change the block name (infotext)=Modifier le nom du bloc (infotext)
+Access:=Accès :
 TA3 Button/Switch=Bouton/interrupteur TA3
 TA4 Button/Switch=Bouton/interrupteur TA4
 
 ##[ logic/button.lua ]##
 ##[ logic/button_2x.lua ]##
 ##[ logic/button_4x.lua ]##
-Type=
-Access=
-Button protection=
+Type=Type
+Access=Accès
+Button protection=Protection du bouton
 
 ##[ logic/button.lua ]##
 ##[ logic/button_2x.lua ]##
@@ -839,8 +839,8 @@ Button protection=
 ##[ logic/charge_detector.lua ]##
 ##[ logic/gaze_sensor.lua ]##
 ##[ logic/player_detector.lua ]##
-Number=
-Command=
+Number=Numéro
+Command=Commande
 
 ##[ logic/button.lua ]##
 ##[ logic/cart_detector.lua ]##
@@ -857,31 +857,31 @@ Insert destination node number(s)=Insérer le numéro de destination du nœud (s
 
 ##[ logic/button.lua ]##
 ##[ logic/gaze_sensor.lua ]##
-Destination block number(s)=
+Destination block number(s)=Numéro(s) de bloc de destination
 
 ##[ logic/button_2x.lua ]##
-TA4 2x Button=
+TA4 2x Button=TA4 Double bouton
 
 ##[ logic/button_2x.lua ]##
 ##[ logic/button_4x.lua ]##
-Momentary button or on/off switch=
-Label for the button=
-Command to be sent (ignored for switches)=
+Momentary button or on/off switch=Bouton momentané ou interrupteur marche/arrêt
+Label for the button=Étiquette du bouton
+Command to be sent (ignored for switches)=Commande à envoyer (ignorée pour les interrupteurs)
 
 ##[ logic/button_2x.lua ]##
 ##[ logic/button_4x.lua ]##
 ##[ logic/charge_detector.lua ]##
 ##[ logic/player_detector.lua ]##
-Destination block number=
+Destination block number=Numéro de bloc de destination
 
 ##[ logic/button_2x.lua ]##
 ##[ logic/button_4x.lua ]##
 ##[ logic/signallamp_2x.lua ]##
 ##[ logic/signallamp_4x.lua ]##
-Label=
+Label=Étiquette
 
 ##[ logic/button_4x.lua ]##
-TA4 4x Button=
+TA4 4x Button=TA4 Quadruple bouton
 
 ##[ logic/cart_detector.lua ]##
 TA3 Cart Detector=Détecteur de chariot TA3
@@ -896,109 +896,109 @@ accept=accepter
 TA3 Player Detector=Détecteur de joueur TA3
 
 ##[ logic/charge_detector.lua ]##
-TA4 Energy Storage Charge Detector=
-Switch point=
-Storage charge level switch point=
-Command to send when the energy storage charge@nlevel falls below the specified switch point=
-Command to send when the energy storage charge@nlevel rises above the specified switch point=
+TA4 Energy Storage Charge Detector=TA4 Détecteur de charge du stockage d'énergie
+Switch point=Seuil de basculement
+Storage charge level switch point=Seuil de basculement du niveau de charge du stockage
+Command to send when the energy storage charge@nlevel falls below the specified switch point=Commande à envoyer lorsque le niveau de charge@ndu stockage d'énergie passe sous le point de commutation spécifié
+Command to send when the energy storage charge@nlevel rises above the specified switch point=Commande à envoyer lorsque le niveau de charge@ndu stockage d'énergie dépasse le point de commutation spécifié
 
 ##[ logic/collector.lua ]##
-Node numbers to read the states from=numéros de noeud à lire les états de 
-Node number to send the events to=numéro de nœud pour envoyer les événements à 
+Node numbers to read the states from=numéros de nœud à partir desquels lire les états
+Node number to send the events to=numéro de nœud auquel envoyer les événements
 Send an event if state is equal or larger than=Envoyer un événement si l'état est égal ou supérieur à
 TA4 State Collector=Collecteur d'état TA4
 
 ##[ logic/command_converter.lua ]##
-TA3 Command Converter=
-Receive=
-Sent command=
-Send delay (s)=
+TA3 Command Converter=TA3 Convertisseur de commande
+Receive=Recevoir
+Sent command=Commande envoyée
+Send delay (s)=Délai d'envoi (s)
 
 ##[ logic/detector.lua ]##
-On Time=
-The time between the 'on' and 'off' commands.=
-The time after the 'off' command@nuntil the next 'on' command is accepted.=
-Configured Items=
-Items which generate an 'on' command.@nIf empty, all passed items generate an 'on' command.=
-Counts down the number of items passed through@nand only triggers an 'on' command when it reaches zero.=
-Current countdown=
-Current countdown value.=
-TA3 Item Detector=
-TA4 Item Detector=
+On Time=Durée d'activation
+The time between the 'on' and 'off' commands.=Le délai entre les commandes 'on' et 'off'.
+The time after the 'off' command@nuntil the next 'on' command is accepted.=Le délai après la commande 'off'@njusqu'à l'acceptation de la prochaine commande 'on'.
+Configured Items=Objets configurés
+Items which generate an 'on' command.@nIf empty, all passed items generate an 'on' command.=Objets qui génèrent une commande 'on'.@nSi la liste est vide, tous les objets traversés génèrent une commande 'on'.
+Counts down the number of items passed through@nand only triggers an 'on' command when it reaches zero.=Décompte le nombre d'objets traversés@net ne déclenche une commande 'on' que lorsqu'il atteint zéro.
+Current countdown=Compteur à rebours actuel
+Current countdown value.=Valeur actuelle du compteur à rebours.
+TA3 Item Detector=TA3 Détecteur d'objets
+TA4 Item Detector=TA4 Détecteur d'objets
 
 ##[ logic/detector.lua ]##
 ##[ logic/logic_block.lua ]##
-Blocking Time=
+Blocking Time=Temps de blocage
 
 ##[ logic/detector.lua ]##
 ##[ ta4_power/electricmeter.lua ]##
-Countdown=
+Countdown=Compteur à rebours
 
 ##[ logic/flipflop.lua ]##
-TA3 Flip-Flop=
+TA3 Flip-Flop=TA3 Bascule
 
 ##[ logic/gaze_sensor.lua ]##
-TA4 Gaze Sensor=
-Player Names=
-Input the player name(s) separated by blanks.@nIf empty, only the owner is accepted.=
-Command to send when sensor is viewed=
-Command to send when sensor is no longer viewed=
+TA4 Gaze Sensor=TA4 Capteur de regard
+Player Names=Noms des joueurs
+Input the player name(s) separated by blanks.@nIf empty, only the owner is accepted.=Saisissez les noms de joueur séparés par des espaces.@nSi vide, seul le propriétaire est accepté.
+Command to send when sensor is viewed=Commande à envoyer lorsque le capteur est observé
+Command to send when sensor is no longer viewed=Commande à envoyer lorsque le capteur n'est plus observé
 
 ##[ logic/lib.lua ]##
 ##[ lua_controller/sensorchest.lua ]##
-connected with=
+connected with=connecté à
 
 ##[ logic/light_detector.lua ]##
-Send signal if light level is above:=
-TA3 Light Detector=
+Send signal if light level is above:=Envoyer un signal si le niveau de lumière dépasse :
+TA3 Light Detector=TA3 Détecteur de lumière
 
 ##[ logic/logic_block.lua ]##
-Send an 'on'/'off' command if the@nexpression becomes true.@n=
+Send an 'on'/'off' command if the@nexpression becomes true.@n=Envoyer une commande 'on'/'off' si@nl'expression devient vraie.@n
 @nRule:@n<output> @= on/off if <input-expression> is true@n=
-@n<output> is the block number to which the@ncommand should be sent.@n=
-@n<input-expression> is a boolean expression@nwhere input numbers are evaluated.@n=
+@n<output> is the block number to which the@ncommand should be sent.@n=@n<output> est le numéro de bloc vers lequel la@ncommande doit être envoyée.@n
+@n<input-expression> is a boolean expression@nwhere input numbers are evaluated.@n=@n<input-expression> est une expression booléenne@noù les nombres d'entrée sont évalués.@n
 @nExamples:@n1234 @=@= on@n1234 @=@= off@n1234 @=@= on and 2345 @=@= off@n2345 ~@= 3456@n=
 @nValid operators:@nand   or   on   off   me   @=@=   ~@=   (   )@n=
 '~@=' means: not equal@n=
-'me' has to be used for the own block number.@n=
-@nAll rules are checked with each received@ncommand.=
-@nThe internal processing time for all@ncommands is 100 ms.=
-Rules=
-Debug=
-Inputs=
-Outputs=
-Syntax=
-Clear=
+'me' has to be used for the own block number.@n='me' doit être utilisé pour votre propre numéro de bloc.@n
+@nAll rules are checked with each received@ncommand.=@nToutes les règles sont vérifiées à chaque@ncommande reçue.
+@nThe internal processing time for all@ncommands is 100 ms.=@nLe temps de traitement interne pour toutes les@ncommandes est de 100 ms.
+Rules=Règles
+Debug=Débogage
+Inputs=Entrées
+Outputs=Sorties
+Syntax=Syntaxe
+Clear=Effacer
 
 ##[ logic/logic_block.lua ]##
 ##[ logic/lua_logic.lua ]##
-Update=
-TA3 Logic Block=
+Update=Mettre à jour
+TA3 Logic Block=TA3 Bloc logique
 
 ##[ logic/logic_block.lua ]##
 ##[ logic/lua_logic.lua ]##
 ##[ move_controller/flycontroller.lua ]##
 ##[ move_controller/movecontroller.lua ]##
-Store=
+Store=Stocker
 
 ##[ logic/logic_block.lua ]##
 ##[ logic/sequencer2.lua ]##
-Help=
+Help=Aide
 
 ##[ logic/mba_detector.lua ]##
-TA4 Mapblock Active Detector=
+TA4 Mapblock Active Detector=TA4 Détecteur de mapblocks actifs
 
 ##[ logic/mesecons_converter.lua ]##
-TA3 Mesecons Converter=
+TA3 Mesecons Converter=TA3 Convertisseur Mesecons
 
 ##[ logic/node_detector.lua ]##
-TA3 Node Detector=
-TA4 Node Detector=
-added=
-removed=
-added or removed=
-Send signal if nodes have been:=
-Click on all blocks whose positions should be checked=
+TA3 Node Detector=TA3 Détecteur de nœuds
+TA4 Node Detector=TA4 Détecteur de nœuds
+added=ajouté
+removed=retiré
+added or removed=ajouté ou retiré
+Send signal if nodes have been:=Envoyer un signal si les nœuds ont été :
+Click on all blocks whose positions should be checked=Cliquez sur tous les blocs dont les positions doivent être vérifiées
 
 ##[ logic/node_detector.lua ]##
 ##[ move_controller/doorcontroller2.lua ]##
@@ -1011,79 +1011,79 @@ Done=Terminé
 block positions are stored.=Les positions des blocs sont enregistrées.
 
 ##[ logic/player_detector.lua ]##
-Radius=
-Search radius=
-Command to send when player is detected=
-Command to send when player moves away=
-TA4 Player Detector=
+Radius=Rayon
+Search radius=Rayon de recherche
+Command to send when player is detected=Commande à envoyer lorsqu'un joueur est détecté
+Command to send when player moves away=Commande à envoyer lorsqu'un joueur s'éloigne
+TA4 Player Detector=TA4 Détecteur de joueurs
 
 ##[ logic/programmer.lua ]##
-[TechAge Programmer] programmer reset=
-[TechAge Programmer] number=
-[TechAge Programmer] Unknown node on=
-[TechAge Programmer] foreign or unknown node!=
-[TechAge Programmer] node programmed!=
-[TechAge Programmer] Error: invalid numbers!=
-[TechAge Programmer] Error: programmer not supported!=
+[TechAge Programmer] programmer reset=[TechAge Programmateur] programmateur réinitialisé
+[TechAge Programmer] number=[TechAge Programmateur] numéro
+[TechAge Programmer] Unknown node on=[TechAge Programmateur] Nœud inconnu sur
+[TechAge Programmer] foreign or unknown node!=[TechAge Programmateur] Nœud étranger ou inconnu !
+[TechAge Programmer] node programmed!=[TechAge Programmateur] Nœud programmé !
+[TechAge Programmer] Error: invalid numbers!=[TechAge Programmateur] Erreur : numéros invalides !
+[TechAge Programmer] Error: programmer not supported!=[TechAge Programmateur] Erreur : programmateur non pris en charge !
 TechAge Programmer (right @= read number, left @= write numbers)=
 
 ##[ logic/repeater.lua ]##
-TA3 Repeater=
+TA3 Repeater=TA3 Répéteur
 
 ##[ logic/sequencer.lua ]##
-TA3 Sequencer=
+TA3 Sequencer=TA3 Séquenceur
 
 ##[ logic/sequencer.lua ]##
 ##[ logic/sequencer2.lua ]##
-stopped=
+stopped=arrêté
 
 ##[ logic/sequencer2.lua ]##
-Syntax:@n=
-'[<num>] <command>'@n=
+Syntax:@n=Syntaxe: @n
+'[<num>] <command>'@n='[<num>] <command>'@n
 @n=
-<num> is a number from 1 to 50000 and is@n=
-the timeslot when the command is executed.@n=
- - 1 corresponds to 100 ms@n=
- - 50000 corresponds to 4 game days@n=
-<command> is one of the following:@n=
- - 'send <node num> <cmnd>' (techage command)@n=
- - 'goto <num>'  (jump to another line)@n=
- - 'stop' (stop the execution)@n=
- - 'nop' (do nothing)@n=
-Example:@n=
-Cycle time=
-Timer cycle time (default: 100 ms)=
-Ignore OFF command=
-If 'yes' a received OFF command won't stop the sequencer=
-Reset on reload=
-Restart the sequencer when the map block is reloaded=
-Delay on reload=
-Delay in seconds for start of execution when map block is reloaded=
-Invalid command!=
-Stop=
-Start=
-Commands=
-TA4 Sequencer=
-running=
+<num> is a number from 1 to 50000 and is@n=<num> est un nombre de 1 à 50 000 et est@n
+the timeslot when the command is executed.@n=le créneau horaire pendant lequel la commande est exécutée.@n
+ - 1 corresponds to 100 ms@n= - 1 correspond à 100 ms@n
+ - 50000 corresponds to 4 game days@n= - 50000 correspond à 4 jours de jeu@n
+<command> is one of the following:@n=<command> est l'une des suivantes :@n
+ - 'send <node num> <cmnd>' (techage command)@n= - 'send <node num> <cmnd>' (commande TechAge)@n
+ - 'goto <num>'  (jump to another line)@n= - 'goto <num>'  (sauter à une autre ligne)@n
+ - 'stop' (stop the execution)@n= - 'stop' (arrêter l'exécution)@n
+ - 'nop' (do nothing)@n= - 'nop' (ne rien faire)@n
+Example:@n=Exemple :@n
+Cycle time=Temps de cycle
+Timer cycle time (default: 100 ms)=Temps de cycle du minuteur (par défaut : 100 ms)
+Ignore OFF command=Ignorer la commande OFF
+If 'yes' a received OFF command won't stop the sequencer=Si 'yes', une commande OFF reçue n'arrêtera pas le séquenceur
+Reset on reload=Réinitialiser au rechargement
+Restart the sequencer when the map block is reloaded=Redémarrer le séquenceur lorsque le bloc de la carte est rechargé
+Delay on reload=Délai au rechargement
+Delay in seconds for start of execution when map block is reloaded=Délai en secondes avant le début de l'exécution lors du rechargement du bloc de carte
+Invalid command!=Commande invalide !
+Stop=Arrêter
+Start=Démarrer
+Commands=Commandes
+TA4 Sequencer=TA4 Séquenceur
+running=en cours d'exécution
 
 ##[ logic/signallamp.lua ]##
-TechAge Color Lamp=
-TechAge Color Lamp 2=
+TechAge Color Lamp=TechAge Lampe de couleur
+TechAge Color Lamp 2=TechAge Lampe de couleur 2
 
 ##[ logic/signallamp_2x.lua ]##
-TA4 2x Signal Lamp=
+TA4 2x Signal Lamp=TA4 Double lampe de signalisation
 
 ##[ logic/signallamp_2x.lua ]##
 ##[ logic/signallamp_4x.lua ]##
-Label for the lamp=
+Label for the lamp=Étiquette de la lampe
 
 ##[ logic/signallamp_4x.lua ]##
-TA4 4x Signal Lamp=
+TA4 4x Signal Lamp=TA4 Quadruple lampe de signalisation
 
 ##[ logic/terminal.lua ]##
 Syntax error, try help=Erreur de syntaxe, essayez l'aide
 commands like: help=commandes comme: aide
-TA4 Terminal=
+TA4 Terminal=TA4 Terminal
 
 ##[ logic/terminal.lua ]##
 ##[ power/power_terminal2.lua ]##
@@ -1093,14 +1093,14 @@ Enter=Saisir
 TA3 Timer=TA3 Minuteur
 
 ##[ logic/trafficlight.lua ]##
-TA4 Traffic Light=
-TA4 Traffic Light Pole=
-TA4 Traffic Light Connector=
-TA4 Traffic Light Arm=
+TA4 Traffic Light=TA4 Feu de circulation
+TA4 Traffic Light Pole=TA4 Mât de feu de circulation
+TA4 Traffic Light Connector=TA4 Connecteur de feu de circulation
+TA4 Traffic Light Arm=TA4 Bras de feu de circulation
 
 ##[ lua_controller/sensorchest.lua ]##
-Allow public chest access=
-TA4 Sensor Chest=
+Allow public chest access=Permettre l'accès public au coffre
+TA4 Sensor Chest=TA4 Coffre à capteurs
 
 ##[ move_controller/doorblock.lua ]##
 TechAge Door Block=Bloc de porte TechAge
@@ -1111,12 +1111,12 @@ TA3 Door Controller=TA3 Contrôleur de porte
 
 ##[ move_controller/doorcontroller2.lua ]##
 Ctrl,Inv=Ctrl,Inv
-Exchange=
-with door sound=
+Exchange=Échanger
+with door sound=avec son de porte
 TA3 Door Controller II=TA3 Contrôleur de porte II
 Click on all the blocks that are part of the door/gate=Cliquez sur tous les blocs qui font partie de la porte/du portail
-Blocks exchanged=
-Blocks reset=
+Blocks exchanged=Blocs échangés
+Blocks reset=Blocs réinitialisés
 
 ##[ move_controller/doorcontroller2.lua ]##
 ##[ move_controller/flycontroller.lua ]##
@@ -1127,79 +1127,79 @@ Recording...=Enregistrement...
 
 ##[ move_controller/doorcontroller2.lua ]##
 ##[ move_controller/movecontroller.lua ]##
-Show positions=
+Show positions=Afficher les positions
 
 ##[ move_controller/doorcontroller2.lua ]##
 ##[ move_controller/movecontroller.lua ]##
 ##[ move_controller/movecontroller2.lua ]##
-Reset=
+Reset=Réinitialiser
 
 ##[ move_controller/flycontroller.lua ]##
-Teleport mode=
-Move a player without moving blocks=
-TA5 Fly Controller=
-Flight route (A to B)=
-Test=
-See chat output=
-[TA4 Fly Controller] Recording is missing!=
-Error: Recording is missing !!=
-[TA4 Fly Controller] Invalid path!=
+Teleport mode=Mode de téléportation
+Move a player without moving blocks=Déplacer un joueur sans déplacer les blocs
+TA5 Fly Controller=TA5 Contrôleur de vol
+Flight route (A to B)=Itinéraire de vol (A vers B)
+Test=Test
+See chat output=Voir la sortie du chat
+[TA4 Fly Controller] Recording is missing!=[TA4 Contrôleur de vol] Enregistrement manquant !
+Error: Recording is missing !!=Erreur : Enregistrement manquant !!
+[TA4 Fly Controller] Invalid path!=[TA4 Contrôleur de vol] Chemin invalide !
 
 ##[ move_controller/flycontroller.lua ]##
 ##[ move_controller/movecontroller.lua ]##
-Switch to the remote controlled 'move xyz' mode=
-Move A-B=
-Move B-A=
-Move=
-Stored=
+Switch to the remote controlled 'move xyz' mode=Basculer en mode 'move xyz' télécommandé
+Move A-B=Déplacer A-B
+Move B-A=Déplacer B-A
+Move=Déplacer
+Stored=Stocké
 
 ##[ move_controller/flycontroller.lua ]##
 ##[ move_controller/movecontroller.lua ]##
 ##[ move_controller/movecontroller2.lua ]##
-Maximum Speed=
-Maximum speed for moving blocks=
-Move block height=
-Value in the range of 0.0 to 1.0=
-Object offset=
-Y-offset for non-player objects like vehicles (-0.5 to 0.5)=
-Click on all blocks that shall be moved=
+Maximum Speed=Vitesse maximale
+Maximum speed for moving blocks=Vitesse maximale pour les blocs en mouvement
+Move block height=Hauteur des blocs déplacés
+Value in the range of 0.0 to 1.0=Valeur comprise entre 0.0 et 1.0
+Object offset=Décalage d'objet
+Y-offset for non-player objects like vehicles (-0.5 to 0.5)=Décalage vertical pour les objets non-joueurs comme les véhicules (-0.5 à 0.5)
+Click on all blocks that shall be moved=Cliquez sur tous les blocs à déplacer
 
 ##[ move_controller/gateblock.lua ]##
 TechAge Gate Block=Bloc de porte TechAge
 
 ##[ move_controller/movecontroller.lua ]##
-Move distance=
-Move distance (A to B)=
-Error: Invalid distance !!=
-TA Rack and Pinion=
+Move distance=Distance de déplacement
+Move distance (A to B)=Distance de déplacement (A vers B)
+Error: Invalid distance !!=Erreur : Distance invalide !
+TA Rack and Pinion=TA Crémaillère et pignon
 
 ##[ move_controller/movecontroller.lua ]##
 ##[ move_controller/movecontroller2.lua ]##
-TA4 Move Controller=
+TA4 Move Controller=TA4 Contrôleur de déplacement
 
 ##[ move_controller/movecontroller2.lua ]##
-Control,Inventory=
-Show start positions=
-Pos 1:=
-Test move=
-Node at pos=
-missing=
-TA4 Move Controller II=
-Distance too large!=
-Command syntax error!=
+Control,Inventory=Contrôle, Inventaire
+Show start positions=Afficher les positions de départ
+Pos 1:=Position 1:
+Test move=Tester le déplacement
+Node at pos=Nœud à la position
+missing=manquant
+TA4 Move Controller II=TA4 Contrôleur de déplacement II
+Distance too large!=Distance trop grande!
+Command syntax error!=Erreur de syntaxe de commande !
 
 ##[ move_controller/soundblock.lua ]##
-Play=
-TA3 Sound Block=
+Play=Lire
+TA3 Sound Block=TA3 Bloc de son
 
 ##[ move_controller/turncontroller.lua ]##
-TA4 Turn Controller=
-Turn left=
-Turn right=
-Click on all blocks that shall be turned=
+TA4 Turn Controller=TA4 Contrôleur de rotation
+Turn left=Tourner à gauche
+Turn right=Tourner à droite
+Click on all blocks that shall be turned=Cliquez sur tous les blocs à faire pivoter
 
 ##[ observer/observer.lua ]##
-TA3 Observation Window=
+TA3 Observation Window=TA3 Fenêtre d'observation
 
 ##[ oil/distiller.lua ]##
 TA3 Distillation Tower Base=Base de la tour de distillation TA3
@@ -1216,24 +1216,24 @@ Remove derrick=Retirer le derrick
 Drill bits missing=Mèches de forage manquantes
 Drill area is protected=La zone de forage est protégée
 item output blocked=sortie d'article bloquée
-Cannot drill @1=
+Cannot drill @1=Impossible de forer @1
 Oil Drill Box=Boîte de forage pétrolier
 
 ##[ oil/explore.lua ]##
-depth=
+depth=Profondeur
 Oil=Pétrole
 TA3 Oil Storage=TA3 Entreposage du pétrole
 TA3 Oil Explorer=TA3 Explorateur de pétrole
 
 ##[ oil/pumpjack.lua ]##
-Pumpjack=
-needs power=
-Oil amount=
-no oil=
-Oil Pumpjack=
+Pumpjack=Extracteur de pétrole
+needs power=nécessite de l'énergie
+Oil amount=Quantité de pétrole
+no oil=pas de pétrole
+Oil Pumpjack=Extracteur de pétrole
 
 ##[ oil/reboiler.lua ]##
-TA3 Oil Reboiler=
+TA3 Oil Reboiler=TA3 Rebouilleur de pétrole
 
 ##[ oil/tower.lua ]##
 TA3 Derrick=TA3 Derrick
@@ -1249,89 +1249,89 @@ TA2 Drive Axle=Axe d'entraînement TA2
 TA Electric Cable=TA Câble électrique
 
 ##[ power/formspecs.lua ]##
-Block has a wrench menu=
-Maximum output [ku]=
-The maximum power the generator can provide=
-Current output [ku]=
-The current power the generator provides=
-Charge termination=
-Range in which the generator reduces its power=
+Block has a wrench menu=Le bloc a un menu de configuration (clé)
+Maximum output [ku]=Production maximale [ku]
+The maximum power the generator can provide=La puissance maximale que le générateur peut fournir
+Current output [ku]=Production actuelle [ku]
+The current power the generator provides=La puissance actuelle fournie par le générateur
+Charge termination=Fin de charge
+Range in which the generator reduces its power=Plage dans laquelle le générateur réduit sa puissance
 
 ##[ power/formspecs.lua ]##
 ##[ power/power_terminal2.lua ]##
-Charging=
+Charging=Charge
 
 ##[ power/formspecs.lua ]##
 ##[ power/power_terminal2.lua ]##
 ##[ ta4_power/transformer.lua ]##
-Storage=
+Storage=Stockage
 
 ##[ power/formspecs.lua ]##
 ##[ ta4_power/electricmeter.lua ]##
 ##[ ta4_power/transformer.lua ]##
-Power=
+Power=Puissance
 
 ##[ power/gearbox.lua ]##
 TA2 Gearbox=Boîte de vitesses TA2
 
 ##[ power/junctionbox.lua ]##
-TA Electric Junction Box=
+TA Electric Junction Box=TA Boîte de jonction électrique
 
 ##[ power/power_line.lua ]##
-TA Power Line=
-TA Power Pole Top 2 (for landlines)=
-TA Power Pole Top (for up to 6 connections)=
-TA Power Pole=
+TA Power Line=TA Ligne électrique
+TA Power Pole Top 2 (for landlines)=TA Tête de poteau électrique 2 (pour lignes aériennes)
+TA Power Pole Top (for up to 6 connections)=TA Tête de poteau électrique (jusqu'à 6 connexions)
+TA Power Pole=TA Poteau électrique
 
 ##[ power/power_terminal2.lua ]##
-Network Data=
-Consumer=
-Number of network nodes:=
-Number of generators:=
-Number of consumers:=
-Number of storage systems:=
-TA3 Power Terminal=
-Commands@nhelp . . . print this text@ncls  . . . . clear screen@ngen    . . print generators@nsto     . . print storage systems@ncon1  . . print consumers with power consumption between 1 and 10 ku@ncon2  . . print consumers with power consumption with 10 ku or above@n=
+Network Data=Données réseau
+Consumer=Consommateur
+Number of network nodes:=Nombre de nœuds réseau :
+Number of generators:=Nombre de générateurs :
+Number of consumers:=Nombre de consommateurs :
+Number of storage systems:=Nombre de systèmes de stockage :
+TA3 Power Terminal=TA3 Terminal électrique
+Commands@nhelp . . . print this text@ncls  . . . . clear screen@ngen    . . print generators@nsto     . . print storage systems@ncon1  . . print consumers with power consumption between 1 and 10 ku@ncon2  . . print consumers with power consumption with 10 ku or above@n=Commandes@nhelp . . . affiche ce texte@ncls  . . . . efface l'écran@ngen    . . affiche les générateurs@nsto     . . affiche les systèmes de stockage@ncon1  . . affiche les consommateurs avec une consommation entre 1 et 10 ku@ncon2  . . affiche les consommateurs avec une consommation de 10 ku ou plus@n
 
 ##[ power/powerswitch.lua ]##
-TA Power Switch=
-TA Power Switch Small=
+TA Power Switch=TA Interrupteur électrique
+TA Power Switch Small=TA Petit interrupteur électrique
 
 ##[ power/powerswitchbox.lua ]##
 ##[ power/powerswitchbox_legacy.lua ]##
-TA Power Switch Box=
+TA Power Switch Box=TA Boîte d'interrupteur électrique
 
 ##[ power/protection.lua ]##
-Allow to dig/place Techage power lines nearby power poles=
+Allow to dig/place Techage power lines nearby power poles=Permettre de creuser/poser des lignes électriques Techage à proximité des poteaux électriques
 
 ##[ power/steam_pipe.lua ]##
-TA2 Steam Pipe=
+TA2 Steam Pipe=TA2 Tuyau à vapeur
 
 ##[ power/ta4_cable.lua ]##
-TA4 Low Power Cable=
-TA4 Low Power Box=
+TA4 Low Power Cable=TA4 Câble basse puissance
+TA4 Low Power Box=TA4 Boîte de jonction basse puissance
 
 ##[ power/ta4_cable_wall_entry.lua ]##
-TA4 Cable Wall Entry=
+TA4 Cable Wall Entry=TA4 Traversée de mur pour câble
 
 ##[ solar/inverter.lua ]##
-Inverter=
-Power DC=
-Power AC=
-solar network error=
-no solar power=
-TA4 Solar Inverter=
+Inverter=Onduleur
+Power DC=Puissance CC
+Power AC=Puissance CA
+solar network error=Erreur du réseau solaire
+no solar power=Pas de puissance solaire
+TA4 Solar Inverter=TA4 Onduleur solaire
 
 ##[ solar/minicell.lua ]##
-TA4 Streetlamp Solar Cell=
+TA4 Streetlamp Solar Cell=TA4 Cellule solaire de lampadaire
 
 ##[ solar/solarcell.lua ]##
-TA4 Solar Module=
+TA4 Solar Module=TA4 Module solaire
 power=alimentation
-light=
-TA4 Solar Carrier Module=
-TA4 Solar Carrier Module B=
-TA4 Solar Carrier Module T=
+light=lumière
+TA4 Solar Carrier Module=TA4 Module porteur solaire
+TA4 Solar Carrier Module B=TA4 Module porteur solaire B
+TA4 Solar Carrier Module T=TA4 Module porteur solaire T
 
 ##[ steam_engine/boiler.lua ]##
 TA2 Boiler Top=TA2 Chaudière du haut
@@ -1341,47 +1341,47 @@ TA2 Boiler Base=TA2 Base de chaudière
 TA2 Cylinder=Cylindre TA2
 
 ##[ steam_engine/firebox.lua ]##
-TA2 Firebox=
+TA2 Firebox=TA2 Foyer
 
 ##[ steam_engine/flywheel.lua ]##
 Flywheel=La roue motrice
 TA2 Flywheel=La roue motrice TA2
 
 ##[ ta1_watermill/mill.lua ]##
-TA1 Mill Gear=
-TA1 Mill=
+TA1 Mill Gear=TA1 Engrenage de moulin
+TA1 Mill=TA1 Moulin
 
 ##[ ta1_watermill/millboard.lua ]##
-TA1 Apple Wood Board=
-TA1 Jungle Wood Board=
-TA1 Pine Wood Board=
-TA1 Acacia Wood Board=
-TA1 Aspen Wood Board=
-TA1 Apple Millrace Board=
-TA1 Jungle Millrace Board=
-TA1 Pine Millrace Board=
-TA1 Acacia Millrace Board=
-TA1 Aspen Millrace Board=
+TA1 Apple Wood Board=TA1 Planche de bois de pommier
+TA1 Jungle Wood Board=TA1 Planche de bois tropical
+TA1 Pine Wood Board=TA1 Planche de bois de pin
+TA1 Acacia Wood Board=TA1 Planche de bois d'acacia
+TA1 Aspen Wood Board=TA1 Planche de bois de tremble
+TA1 Apple Millrace Board=TA1 Planche de canal en bois de pommier
+TA1 Jungle Millrace Board=TA1 Planche de canal en bois tropical
+TA1 Pine Millrace Board=TA1 Planche de canal en bois de pin
+TA1 Acacia Millrace Board=TA1 Planche de canal en bois d'acacia
+TA1 Aspen Millrace Board=TA1 Planche de canal en bois de tremble
 
 ##[ ta1_watermill/sluice.lua ]##
-TA1 Sluice Gate=
-TA1 Sluice Handle=
+TA1 Sluice Gate=TA1 Vanne
+TA1 Sluice Handle=TA1 Poignée de vanne
 
 ##[ ta1_watermill/ta1_axle.lua ]##
-TA1 Axle=
-TA1 Axle Bearing=
+TA1 Axle=TA1 Arbre de transmission
+TA1 Axle Bearing=TA1 Palier de roulement
 
 ##[ ta1_watermill/watermill.lua ]##
-TA1 Watermill=
+TA1 Watermill=TA1 Moulin à eau
 
 ##[ ta2_energy_storage/ta2_clutch.lua ]##
-TA2 Clutch=
+TA2 Clutch=TA2 Embrayage
 
 ##[ ta2_energy_storage/ta2_weight_chest.lua ]##
-TA2 Weight Chest=
+TA2 Weight Chest=TA2 Coffre à contrepoids
 
 ##[ ta2_energy_storage/ta2_winch.lua ]##
-TA2 Winch=
+TA2 Winch=TA2 Treuil
 
 ##[ ta3_power/akkubox.lua ]##
 TA3 Accu Box=TA3 Boite Accu
@@ -1390,7 +1390,7 @@ TA3 Accu Box=TA3 Boite Accu
 TA2 Power Generator=Générateur d'électricité TA2
 
 ##[ ta3_power/power2axle.lua ]##
-TA3 Electric Motor=
+TA3 Electric Motor=TA3 Moteur électrique
 
 ##[ ta3_power/tiny_generator.lua ]##
 Tiny Generator=Petit générateur
@@ -1398,70 +1398,70 @@ no fuel=pas de carburant
 TA3 Tiny Power Generator=TA3 Petit générateur d'électricité
 
 ##[ ta4_power/electricmeter.lua ]##
-Power countdown=
-Amount of power to be provided before the device turns off=
-TA4 Electric Meter=
-Consumption=
+Power countdown=Décompte de puissance
+Amount of power to be provided before the device turns off=Quantité d'énergie à fournir avant l'arrêt du dispositif
+TA4 Electric Meter=TA4 Compteur électrique
+Consumption=Consommation
 
 ##[ ta4_power/electricmeter.lua ]##
 ##[ ta4_power/transformer.lua ]##
-Max. power=
-Maximum power passed through=
+Max. power=Puissance max.
+Maximum power passed through=Puissance maximale transmise
 
 ##[ ta4_power/laser.lua ]##
-TA4 Laser Beam Emitter=
-Valid destination positions:=
-to=
-Laser beam error!=
-TA4 Laser Beam Receiver=
+TA4 Laser Beam Emitter=TA4 Émetteur de faisceau laser
+Valid destination positions:=Positions de destination valides :
+to=à
+Laser beam error!=Erreur du faisceau laser!
+TA4 Laser Beam Receiver=TA4 Récepteur de faisceau laser
 
 ##[ ta4_power/transformer.lua ]##
-TA4 Isolation Transformer=
+TA4 Isolation Transformer=TA4 Transformateur d'isolement
 
 ##[ teleport/teleport_pipe.lua ]##
-TA5 Teleport Block Liquids=
+TA5 Teleport Block Liquids=TA5 Bloc de téléportation de liquides
 
 ##[ teleport/teleport_pipe.lua ]##
 ##[ teleport/teleport_tube.lua ]##
-Remote block error=
+Remote block error=Bloc distant en erreur
 
 ##[ teleport/teleport_tube.lua ]##
-TA5 Teleport Block Items=
+TA5 Teleport Block Items=TA5 Bloc de téléportation d'objets
 
 ##[ tools/assembly_tool.lua ]##
-TechAge Assembly Tool=
+TechAge Assembly Tool=TechAge Outil d'assemblage
 
 ##[ tools/end_wrench.lua ]##
-Biome=
-Position temperature=
-Node owner=
-Pump connected to tank(s) with: @1=
-Pump connected to no/empty tank(s).=
-Position=
+Biome=Biome
+Position temperature=Température de la position
+Node owner=Propriétaire du nœud
+Pump connected to tank(s) with: @1=Pompe reliée à des réservoirs contenant : @1
+Pump connected to no/empty tank(s).=Pompe reliée à des réservoirs vides ou inexistants.
+Position=Position
 TechAge Info Tool (use @= read status info)=
 
 ##[ tools/pipe_wrench.lua ]##
-TA3 Drill Pipe Wrench=
+TA3 Drill Pipe Wrench=TA3 Clé à tuyaux de forage
 
 ##[ tools/screwdriver.lua ]##
-Block alignment stored!=
-Techage Screwdriver@n(See: TA3 > Tools)=
+Block alignment stored!=Alignement du bloc sauvegardé !
+Techage Screwdriver@n(See: TA3 > Tools)=Techage Tournevis@n(Voir : TA3 > Outils)
 
 ##[ tools/trowel.lua ]##
 TechAge Trowel=Truelle TechAge
 
 ##[ wind_turbine/pillar.lua ]##
-TA4 Pillar=
+TA4 Pillar=TA4 Pilier
 
 ##[ wind_turbine/rotor.lua ]##
-Nacelle is missing=
-TA4 Wind Turbine=
-TA4 Wind Turbine Nacelle=
-TA4 Carbon Fiber=
-TA4 Rotor Blade=
+Nacelle is missing=Nacelle manquante
+TA4 Wind Turbine=TA4 Éolienne
+TA4 Wind Turbine Nacelle=TA4 Nacelle d'éolienne
+TA4 Carbon Fiber=TA4 Fibre de carbone
+TA4 Rotor Blade=TA4 Pale de rotor
 
 ##[ wind_turbine/signallamp.lua ]##
-TA4 Wind Turbine Signal Lamp=
+TA4 Wind Turbine Signal Lamp=TA4 Lampe de signalisation d'éolienne
 
 
 ##### not used anymore #####
@@ -1498,3 +1498,11 @@ Numbers=Numéros
 Notes=Notes
 Save=Sauvegarder
 Close=Fermer
+Cooling failed=Échec du refroidissement
+Meridium Ingot=Lingot de Méridium
+Plasma ring shape error=Erreur de forme de l'anneau de plasma
+Shell shape error@n(@1% found / 100% expected)=Erreur de forme de la coque@n(@1% trouvés / 100% attendus)
+Test Chest=Coffre de test
+Test Generator=Générateur de test
+Test Mini Tank=Mini-réservoir de test
+Test Storage=Stockage de test
