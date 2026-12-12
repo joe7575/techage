@@ -71,7 +71,10 @@ local function get_waste(input)
 	return nil
 end
 
-minetest.after(1, function()
+
+-- Note: "unified_inventory" requires registrations to be done before its first globalstep.
+-- Alternatively, use `core.register_on_mods_loaded` again in its own callback.
+core.after(0, function()
 	for key,_ in pairs(minetest.registered_items) do
 		if key ~= "" then
 			local tbl = minetest.get_all_craft_recipes(key)
