@@ -73,7 +73,7 @@ TA4 Gravel Sieve=TA4 Kiessieb
 
 ##[ basic_machines/grinder.lua ]##
 Grinder=Mühle
-TA1 Mill Base=Mühlenunterteil
+TA1 Mill Base=TA1 Mühlenunterteil
 Grinding=Mahlen
 Milling=Mahlen
 
@@ -105,7 +105,7 @@ area is protected=Bereich ist geschützt
 finished=fertig
 
 ##[ basic_machines/recipe_adapter.lua ]##
-TA4 Recipe Adapter=
+TA4 Recipe Adapter=TA4 Rezept-Adapter
 
 ##[ basic_machines/recipeblock.lua ]##
 TA4 Recipe Block=TA4 Rezept Block
@@ -335,7 +335,7 @@ TA4 Collider Detector Core=TA4 Collider Detektorkern
 TA4 Collider Detector=TA4 Collider Detektor
 
 ##[ collider/inlets.lua ]##
-TA4 Collider Tube Input=TA4 Collider Rohreneingang 
+TA4 Collider Tube Input=TA4 Collider Rohreneingang
 TA4 Collider Pipe Input=TA4 Collider Leitungseingang
 TA4 Collider Pipe Output=TA4 Collider Leitungsausgang
 TA4 Collider Cable Input=TA4 Collider Kabelausgang
@@ -350,7 +350,7 @@ TA4 Collider Magnet Base=TA4 Collider Magnetfuß
 TA4 Vacuum Tube=TA4 Vakuumröhre
 
 ##[ collider/worker.lua ]##
-[TA4] Detector is being built!=[TA4] Detektor wird gebaut! 
+[TA4] Detector is being built!=[TA4] Detektor wird gebaut!
 [TA4] Detector is being removed!=[TA4] Detektor wird  entfernt!
 Item list=Teileliste
 Build detector=Baue Detektor
@@ -649,7 +649,7 @@ TA5 Ceramic Turbine=TA5 Keramikturbine
 TA3 Vacuum Tube=TA3 Vakuumröhre
 TA4 WLAN Chip=TA4 WLAN Chip
 WLAN Chip=WLAN Chip
-TA4 RAM Chip=RAM Chip
+TA4 RAM Chip=TA4 RAM Chip
 TA4 LEDs=TA4 LEDs
 TA5 AI Chip=TA5 KI Chip
 TA5 AI Chip II=TA5 KI Chip II
@@ -708,7 +708,7 @@ Iron Powder=Eisen Pulver
 Clay Powder=Ton Pulver
 Aluminum Powder=Aluminium Pulver
 Silver Sandstone Powder=Silbersandstein Pulver
-Graphite Powder=Graphitpulver 
+Graphite Powder=Graphitpulver
 
 ##[ items/redstone.lua ]##
 Red Stone=Rotstein
@@ -810,7 +810,7 @@ Error: Not on sea level!=Fehler: Nicht auf Meereshöhe!
 Error: No water available!=Fehler: Kein Wasser verfügbar!
 Error: No natural water!=Fehler: Kein natürliches Wasser!
 Operational=Betriebsbereit
-TA4 Water Inlet=TA4 Wasssereinlass
+TA4 Water Inlet=TA4 Wassereinlass
 
 ##[ liquids/waterpump.lua ]##
 Water Pump=Wasserpumpe
@@ -838,7 +838,7 @@ Close=Schließen
 
 ##[ logic/button.lua ]##
 Button or switch=Taster oder Schalter
-Command to be sent=Zu sendender Befehl 
+Command to be sent=Zu sendender Befehl
 Infotext=Infotext
 Change the block name (infotext)=Ändere den Blocknamen
 Access:=Zugriff:
@@ -891,7 +891,7 @@ Command to be sent (ignored for switches)=Zu sendender Befehl (wird für Schalte
 ##[ logic/button_4x.lua ]##
 ##[ logic/charge_detector.lua ]##
 ##[ logic/player_detector.lua ]##
-Destination block number=Zielblocknummer 
+Destination block number=Zielblocknummer
 
 ##[ logic/button_2x.lua ]##
 ##[ logic/button_4x.lua ]##
@@ -980,7 +980,7 @@ Send an 'on'/'off' command if the@nexpression becomes true.@n=Sende ein 'on'/'of
 @nValid operators:@nand   or   on   off   me   @=@=   ~@=   (   )@n=@nGültige Operatoren:@nand   or   on   off   @=@=   ~@=   (   )@n
 '~@=' means: not equal@n='~@=' bedeutet: ungleich@n
 'me' has to be used for the own block number.@n='me' wird für die eigene Blocknummer verwendet.@n
-@nAll rules are checked with each received@ncommand.=@nAlle Regeln werden mit jedem empfangenen@nBefehl überprüft. 
+@nAll rules are checked with each received@ncommand.=@nAlle Regeln werden mit jedem empfangenen@nBefehl überprüft.
 @nThe internal processing time for all@ncommands is 100 ms.=@nDie interne Durchlaufzeit für alle@nKommandos beträgt 100 ms.
 Rules=Regeln
 Debug=Debug
@@ -1119,7 +1119,7 @@ TA4 Traffic Light Arm=TA4 Ampel Arm
 
 ##[ lua_controller/sensorchest.lua ]##
 Allow public chest access=Erlaube öffentlichen Zugriff
-TA4 Sensor Chest=Sensorkiste
+TA4 Sensor Chest=TA4 Sensorkiste
 
 ##[ move_controller/doorblock.lua ]##
 TechAge Door Block=TechAge Türblock
@@ -1391,7 +1391,7 @@ TA1 Axle=TA1 Achse
 TA1 Axle Bearing=TA1 Achsenlager
 
 ##[ ta1_watermill/watermill.lua ]##
-TA1 Watermill=TA1 Wasssermühle
+TA1 Watermill=TA1 Wassermühle
 
 ##[ ta2_energy_storage/ta2_clutch.lua ]##
 TA2 Clutch=TA2 Kupplung
@@ -1459,7 +1459,7 @@ TA5 Teleport Block Liquids=TA5 Teleport Block Flüssigkeiten
 
 ##[ teleport/teleport_pipe.lua ]##
 ##[ teleport/teleport_tube.lua ]##
-Remote block error=Fehler entfernter Block 
+Remote block error=Fehler entfernter Block
 
 ##[ teleport/teleport_tube.lua ]##
 TA5 Teleport Block Items=TA5 Teleport Block Gegenstände
