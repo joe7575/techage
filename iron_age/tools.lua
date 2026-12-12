@@ -99,4 +99,4 @@ local function tools()
 	})
 end
 
-minetest.after(1, tools)
+minetest.register_on_mods_loaded(tools)
