@@ -104,11 +104,11 @@ local function on_receive_fields(pos, formname, fields, sender)
 	elseif fields.tab == "2" then
 		meta:set_string("formspec", formspec2(recipe_idx))
 	elseif fields.next == ">>" then
-		recipe_idx = math.min(recipe_idx + 1, NumRecipes)
+		recipe_idx = (recipe_idx % NumRecipes) + 1
 		meta:set_int("recipe_idx", recipe_idx)
 		meta:set_string("formspec", formspec2(recipe_idx))
 	elseif fields.priv == "<<" then
-		recipe_idx = math.max(recipe_idx - 1, 1)
+		recipe_idx = ((recipe_idx - 2) % NumRecipes) + 1
 		meta:set_int("recipe_idx", recipe_idx)
 		meta:set_string("formspec", formspec2(recipe_idx))
 	end

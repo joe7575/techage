@@ -31,7 +31,7 @@ end
 
 local function push_items(pos, items)
 	local pos1 = {x=pos.x, y=pos.y-1, z=pos.z}
-	local node = techage.get_node_lvm(pos1)
+	local node = techage.get_node_lvm(pos1) -- forceload mapblock
 	minetest.add_item({x=pos.x, y=pos.y-0.4, z=pos.z}, items)
 end
 
@@ -78,6 +78,13 @@ local function on_construct(pos)
 	inv:set_size('src', 1)
 end
 
+local function start_timer(pos)
+	local timer = core.get_node_timer(pos)
+	if not timer:is_started() then
+		timer:start(1.5)
+	end
+end
+
 local function on_punch(pos, node, puncher, pointed_thing)
 	local wielded_item = puncher:get_wielded_item():get_name()
 	if wielded_item == "default:gravel" or wielded_item == "techage:basalt_gravel" then
@@ -86,7 +93,7 @@ local function on_punch(pos, node, puncher, pointed_thing)
 		if inv:room_for_item("src", stack) then
 			inv:add_item("src", stack)
 			minetest.swap_node(pos, {name = "techage:sieve0"})
-			minetest.get_node_timer(pos):start(1.5)
+			start_timer(pos)
 			local w = puncher:get_wielded_item()
 			if not minetest.is_creative_enabled(puncher:get_player_name()) then
 				w:take_item(1)
@@ -94,6 +101,18 @@ local function on_punch(pos, node, puncher, pointed_thing)
 			end
 		end
 	end
+end
+
+local function after_dig_node(pos, _, oldmetadata, _)
+	local inv = oldmetadata.inventory
+	local stack = inv and inv.src[1]
+	if stack then
+		push_items(pos, stack)
+	end
+end
+
+local function on_metadata_inventory_put(pos, _, _, _, _)
+	start_timer(pos)
 end
 
 local tiles_data = {
@@ -142,6 +161,8 @@ for idx = 0,3 do
 		on_construct = idx == 3 and on_construct or nil,
 		on_punch = idx == 3 and on_punch or nil,
 		on_timer = keep_running,
+		after_dig_node = after_dig_node,
+		on_metadata_inventory_put = on_metadata_inventory_put,
 
 		minecart_hopper_takeitem = minecart_hopper_takeitem,
 		minecart_hopper_untakeitem = minecart_hopper_untakeitem,
@@ -163,7 +184,7 @@ techage.register_node({"techage:sieve0", "techage:sieve1", "techage:sieve2", "te
 		local inv = meta:get_inventory()
 		if inv:room_for_item("src", stack) then
 			inv:add_item("src", stack)
-			minetest.get_node_timer(pos):start(1.5)
+			start_timer(pos)
 			return true
 		end
 		return false
